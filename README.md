@@ -7,11 +7,11 @@
 ## 目录结构
 
 ```
-rule/QuantumultX/<分类>/<分类>.list   生成产物，每天覆盖
-supplement/<分类>.list                手工维护的补充规则，生成时合并进去
-config/categories.json                分类 → 上游规则集的映射
-generate.py                           生成脚本（仅用标准库）
-SUMMARY.md                            各分类条数，每次生成时更新
+rules/<分类>.list          生成产物，每天覆盖
+supplement/<分类>.list     手工维护的补充规则，生成时合并进去
+config/categories.json     分类 → 上游规则集的映射
+generate.py                生成脚本（仅用标准库）
+SUMMARY.md                 各分类条数，每次生成时更新
 ```
 
 每个产物文件头部是分类名、作者、条数统计和最后一次内容变更时间，正文一行一条，格式为 `类型,值,分类名`，与主流 Quantumult X 规则集仓库一致。

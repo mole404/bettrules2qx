@@ -1,5 +1,5 @@
 # Supplement for Proxy.
-# Rules here are merged into rule/QuantumultX/Proxy/Proxy.list on every build.
+# Rules here are merged into rules/Proxy.list on every build.
 # Lines already covered by the generated source are dropped automatically;
 # add a line here to keep a rule alive that the upstream source does not carry.
 HOST,api.waqi.info,Proxy

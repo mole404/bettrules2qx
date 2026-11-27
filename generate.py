@@ -344,7 +344,7 @@ def build_category(cfg: dict, entry: dict, sha: str, now: str) -> dict:
         raise GenerateError(f"{name}: produced no rules")
 
     meta = {"updated": now, "source": f"{cfg['upstream']['repo']}@{sha}"}
-    out_dir = ROOT / cfg["output"] / name
+    out_dir = ROOT / cfg["output"]
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"{name}.list"
 
@@ -431,7 +431,7 @@ def bootstrap_supplements(cfg: dict) -> None:
         body = "\n".join(f"{k},{v},{name}" for k, v in keep)
         header = (
             f"# Supplement for {name}.\n"
-            f"# Rules here are merged into rule/QuantumultX/{name}/{name}.list on every build.\n"
+            f"# Rules here are merged into {cfg['output']}/{name}.list on every build.\n"
             f"# Lines already covered by the generated source are dropped automatically;\n"
             f"# add a line here to keep a rule alive that the upstream source does not carry.\n"
         )

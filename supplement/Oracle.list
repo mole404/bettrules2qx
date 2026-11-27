@@ -1,5 +1,5 @@
 # Supplement for Oracle.
-# Rules here are merged into rule/QuantumultX/Oracle/Oracle.list on every build.
+# Rules here are merged into rules/Oracle.list on every build.
 # Lines already covered by the generated source are dropped automatically;
 # add a line here to keep a rule alive that the upstream source does not carry.
 HOST-SUFFIX,a1cbafa5ea9a6480cb8e9ffba46cbad9-466059813.us-west-2.elb.amazonaws.com,Oracle

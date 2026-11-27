@@ -5,7 +5,7 @@
     "geosite": "geo/geosite/classical",
     "geoip": "geo/geoip"
   },
-  "output": "rule/QuantumultX",
+  "output": "rules",
   "author": "mole404",
   "repo_url": "https://github.com/mole404/bettrules2qx",
   "categories": [
