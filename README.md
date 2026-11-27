@@ -16,30 +16,6 @@ SUMMARY.md                            各分类条数，每次生成时更新
 
 每个产物文件头部是分类名、作者、条数统计和最后一次内容变更时间，正文一行一条，格式为 `类型,值,分类名`，与主流 Quantumult X 规则集仓库一致。
 
-## 在 Quantumult X 里使用
-
-把原来的 `[filter_remote]` 条目换成对应分类的地址即可，其余字段沿用：
-
-```
-https://raw.githubusercontent.com/mole404/bettrules2qx/main/rule/QuantumultX/Direct/Direct.list, tag=Direct, force-policy=direct, update-interval=86400, enabled=true
-https://raw.githubusercontent.com/mole404/bettrules2qx/main/rule/QuantumultX/Apple/Apple.list, tag=Apple, force-policy=direct, update-interval=86400, enabled=true
-https://raw.githubusercontent.com/mole404/bettrules2qx/main/rule/QuantumultX/iCloud/iCloud.list, tag=iCloud, force-policy=direct, update-interval=86400, enabled=true
-https://raw.githubusercontent.com/mole404/bettrules2qx/main/rule/QuantumultX/WeChat/WeChat.list, tag=WeChat, force-policy=direct, update-interval=86400, enabled=true
-https://raw.githubusercontent.com/mole404/bettrules2qx/main/rule/QuantumultX/Oracle/Oracle.list, tag=Oracle, force-policy=direct, update-interval=86400, enabled=true
-https://raw.githubusercontent.com/mole404/bettrules2qx/main/rule/QuantumultX/Google/Google.list, tag=Google, force-policy=代理, update-interval=86400, enabled=true
-https://raw.githubusercontent.com/mole404/bettrules2qx/main/rule/QuantumultX/Microsoft/Microsoft.list, tag=Microsoft, force-policy=代理, update-interval=86400, enabled=true
-https://raw.githubusercontent.com/mole404/bettrules2qx/main/rule/QuantumultX/AI/AI.list, tag=AI, force-policy=代理, update-interval=86400, enabled=true
-https://raw.githubusercontent.com/mole404/bettrules2qx/main/rule/QuantumultX/Twitter/Twitter.list, tag=Twitter, force-policy=代理, update-interval=86400, enabled=true
-https://raw.githubusercontent.com/mole404/bettrules2qx/main/rule/QuantumultX/Telegram/Telegram.list, tag=Telegram, force-policy=代理, update-interval=86400, enabled=true
-https://raw.githubusercontent.com/mole404/bettrules2qx/main/rule/QuantumultX/GitHub/GitHub.list, tag=GitHub, force-policy=代理, update-interval=86400, enabled=true
-https://raw.githubusercontent.com/mole404/bettrules2qx/main/rule/QuantumultX/Steam/Steam.list, tag=Steam, force-policy=代理, update-interval=86400, enabled=true
-https://raw.githubusercontent.com/mole404/bettrules2qx/main/rule/QuantumultX/Proxy/Proxy.list, tag=Proxy, force-policy=代理, update-interval=86400, enabled=true
-```
-
-文件里每行第三列写的是分类名，带上 `force-policy` 之后会被忽略，所以不需要建同名策略组。`update-interval` 建议设成 `86400`，与上游每天更新的节奏一致。
-
-> **顺序很重要：`Proxy` 必须放在所有其它条目之后。** 它来自上游的 `geolocation-!cn`（全部非中国大陆域名），里面包含 **841 个单标签后缀**（`ac`、`tw`、`uk`、`abbott` 这类 TLD / 品牌后缀）。这类规则会命中该后缀下的所有子域，放到前面会把本该直连或走专用策略的站点一起吃掉。Quantumult X 默认开启「分流匹配优化」，同一类型内按列表顺序优先匹配，所以把更具体的分类排在 `Proxy` 之前即可。
-
 ## 分类与来源
 
 | 分类 | 上游规则集 |
@@ -63,6 +39,7 @@ https://raw.githubusercontent.com/mole404/bettrules2qx/main/rule/QuantumultX/Pro
 - **主机正则无法转换**：上游 `DOMAIN-REGEX` 在 Quantumult X 里没有对应规则类型，会被丢弃并计入生成日志。当前丢弃数量：`Proxy` 151 条、`Direct` 3 条、`Google` 2 条、`AI` 1 条，其余分类为 0。
 - **IP 规则会触发 DNS**：Quantumult X 没有 `no-resolve` 参数，IP 类规则遇到域名请求时会先做一次本地 DNS 查询。这是客户端限制，不是转换问题。
 - **条数比原上游的同类规则集多**：`geolocation-!cn`、`geolocation-cn` 是覆盖面很广的集合，换成它们会让个别文件明显变大——`Proxy` 36,169 条、`Direct` 5,711 条，而按服务名整理的分类通常在几十到两千条之间。规则匹配是按类型和顺序走的，条数本身不是主要开销，但如果你只想覆盖特定站点，可以只引用需要的分类。
+- **`Proxy` 要排在所有分类之后引用**：它来自上游 `geolocation-!cn`（全部非中国大陆域名），里面有 **841 个单标签后缀**（`ac`、`uk`、`abbott` 这类 TLD 与品牌后缀），会命中该后缀下的所有子域。
 - **`supplement/` 的作用**：上游没有、但本地需要保留的规则写在这里，例如支付、登录、私有 CDN 这类域名。生成时按「类型 + 值」合并并自动去重；如果某条规则后来被上游收录，它会自动被识别为重复而只保留一条。
 
 ## 更新方式
