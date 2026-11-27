@@ -1,0 +1,14 @@
+# Supplement for iCloud.
+# Rules here are merged into rule/QuantumultX/iCloud/iCloud.list on every build.
+# Lines already covered by the generated source are dropped automatically;
+# add a line here to keep a rule alive that the upstream source does not carry.
+HOST-SUFFIX,apple-cloudkit.com,iCloud
+HOST-SUFFIX,apple-livephotoskit.com,iCloud
+HOST-SUFFIX,apzones.com,iCloud
+HOST-SUFFIX,cdn-apple.com,iCloud
+HOST-SUFFIX,gc.apple.com,iCloud
+HOST-SUFFIX,icloud.apple.com,iCloud
+HOST-SUFFIX,icloud.cn,iCloud
+HOST-SUFFIX,iwork.apple.com,iCloud
+HOST-SUFFIX,www-cdn.icloud.com.akadns.net,iCloud
+HOST-KEYWORD,icloud.com.akadns.net,iCloud

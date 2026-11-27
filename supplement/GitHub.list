@@ -1,0 +1,10 @@
+# Supplement for GitHub.
+# Rules here are merged into rule/QuantumultX/GitHub/GitHub.list on every build.
+# Lines already covered by the generated source are dropped automatically;
+# add a line here to keep a rule alive that the upstream source does not carry.
+HOST-SUFFIX,github-atom-io-herokuapp-com.freetls.fastly.net,GitHub
+HOST-SUFFIX,github-avatars.oss-cn-hongkong.aliyuncs.com,GitHub
+HOST-SUFFIX,github-cloud.s3.amazonaws.com,GitHub
+HOST-SUFFIX,rawgit.com,GitHub
+HOST-SUFFIX,rawgithub.com,GitHub
+HOST-KEYWORD,github,GitHub

@@ -1,0 +1,11 @@
+# Supplement for WeChat.
+# Rules here are merged into rule/QuantumultX/WeChat/WeChat.list on every build.
+# Lines already covered by the generated source are dropped automatically;
+# add a line here to keep a rule alive that the upstream source does not carry.
+HOST,slife.xy-asia.com,WeChat
+HOST-SUFFIX,wechatlegal.net,WeChat
+HOST-SUFFIX,wechatos.net,WeChat
+HOST-SUFFIX,wechatpay.com,WeChat
+USER-AGENT,MicroMessenger*,WeChat
+USER-AGENT,WeChat*,WeChat
+IP-ASN,132203,WeChat

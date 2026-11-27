@@ -1,0 +1,26 @@
+{
+  "upstream": {
+    "repo": "appshubcc/bett-rules",
+    "ref": "meta",
+    "geosite": "geo/geosite/classical",
+    "geoip": "geo/geoip"
+  },
+  "output": "rule/QuantumultX",
+  "author": "mole404",
+  "repo_url": "https://github.com/mole404/bettrules2qx",
+  "categories": [
+    { "name": "Direct", "geosite": ["geolocation-cn"], "geoip": [], "bootstrap": { "from": "Direct", "mode": "full" } },
+    { "name": "iCloud", "geosite": ["icloud"], "geoip": [], "bootstrap": { "from": "iCloud", "mode": "diff" } },
+    { "name": "Apple", "geosite": ["apple"], "geoip": ["apple"], "bootstrap": { "from": "Apple", "mode": "diff" } },
+    { "name": "WeChat", "geosite": ["tencent"], "geoip": [], "bootstrap": { "from": "WeChat", "mode": "diff" } },
+    { "name": "Oracle", "geosite": ["oracle"], "geoip": [], "bootstrap": { "from": "Oracle", "mode": "diff" } },
+    { "name": "AI", "geosite": ["category-ai-!cn"], "geoip": [] },
+    { "name": "Google", "geosite": ["google"], "geoip": ["google"], "bootstrap": { "from": "Google", "mode": "diff" } },
+    { "name": "Microsoft", "geosite": ["microsoft"], "geoip": [], "bootstrap": { "from": "Microsoft", "mode": "diff" } },
+    { "name": "Twitter", "geosite": ["twitter"], "geoip": ["twitter"], "bootstrap": { "from": "Twitter", "mode": "diff" } },
+    { "name": "Telegram", "geosite": ["telegram"], "geoip": ["telegram"], "bootstrap": { "from": "Telegram", "mode": "diff" } },
+    { "name": "GitHub", "geosite": ["github"], "geoip": [], "bootstrap": { "from": "GitHub", "mode": "diff" } },
+    { "name": "Steam", "geosite": ["steam"], "geoip": ["steam"], "bootstrap": { "from": "Steam", "mode": "diff" } },
+    { "name": "Proxy", "geosite": ["geolocation-!cn"], "geoip": [], "bootstrap": { "from": "Proxy", "mode": "diff" } }
+  ]
+}
