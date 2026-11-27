@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import ipaddress
 import json
+import re
 import sys
 import time
 import urllib.error
@@ -82,7 +83,11 @@ def fetch(url: str, attempts: int = 3) -> str:
                 url, headers={"User-Agent": "bettrules2qx/1.0 (+github actions)"}
             )
             with urllib.request.urlopen(req, timeout=45) as resp:
-                return resp.read().decode("utf-8", "replace")
+                payload = resp.read()
+            try:
+                return payload.decode("utf-8")
+            except UnicodeDecodeError as exc:
+                raise GenerateError(f"{url}: payload is not valid UTF-8 ({exc})") from exc
         except urllib.error.HTTPError as exc:
             last = exc
             if exc.code in (403, 404):
@@ -109,6 +114,33 @@ def upstream_sha(cfg: dict) -> str:
         return "unknown"
 
 
+DOMAIN_RE = re.compile(r"^[a-z0-9_*?.-]+$")
+
+
+def validate(kind: str, value: str, origin: str) -> None:
+    """Reject rules the client would silently drop or misread."""
+    if not value or value != value.strip() or "," in value or any(c.isspace() for c in value):
+        raise GenerateError(f"{origin}: bad value {value!r} for {kind}")
+    if kind == "HOST-KEYWORD":
+        return
+    if kind in DOMAIN_TYPES:
+        # Single-label values are legitimate here: geolocation lists carry TLD-level
+        # suffixes such as "uk" or brand TLDs, and QX matches them as plain suffixes.
+        if not DOMAIN_RE.match(value):
+            raise GenerateError(f"{origin}: {value!r} is not a valid host for {kind}")
+    elif kind in ("IP-CIDR", "IP6-CIDR"):
+        try:
+            net = ipaddress.ip_network(value, strict=False)
+        except ValueError as exc:
+            raise GenerateError(f"{origin}: bad network {value!r}") from exc
+        want = 4 if kind == "IP-CIDR" else 6
+        if net.version != want:
+            raise GenerateError(f"{origin}: {value!r} is IPv{net.version}, expected {kind}")
+    elif kind == "IP-ASN":
+        if not value.isdigit():
+            raise GenerateError(f"{origin}: bad ASN {value!r}")
+
+
 def parse_classical(text: str) -> tuple[list[tuple[str, str]], list[str], list[str]]:
     """Return (rules, dropped_regex, unknown_lines)."""
     rules: list[tuple[str, str]] = []
@@ -130,6 +162,7 @@ def parse_classical(text: str) -> tuple[list[tuple[str, str]], list[str], list[s
         if mapped is None:
             dropped.append(line)
             continue
+        validate(mapped, value, "source")
         rules.append((mapped, value))
     return rules, dropped, unknown
 
@@ -164,6 +197,7 @@ def parse_rule_lines(text: str) -> tuple[list[tuple[str, str]], list[str]]:
         if len(parts) < 2 or parts[0] not in RULE_ORDER:
             skipped.append(line)
             continue
+        validate(parts[0], parts[1], "supplement")
         rules.append((parts[0], parts[1]))
     return rules, skipped
 
@@ -284,26 +318,28 @@ def build_category(cfg: dict, entry: dict, sha: str, now: str) -> dict:
     if unknown:
         raise GenerateError(f"{name}: unrecognised source lines: {unknown[:5]}")
 
-    before = len({norm(k, v) for k, v in rules})
+    src_keys = {norm(k, v) for k, v in rules}
+    before = len(src_keys)
     exact = {v.lower() for k, v in rules if k == "HOST"}
     suffix = {v.lower() for k, v in rules if k == "HOST-SUFFIX"}
 
     sup_path = SUPPLEMENT_DIR / f"{name}.list"
-    supplement_used = 0
-    supplement_stale = 0
+    sup_keys: set[tuple[str, str]] = set()
     if sup_path.exists():
         sup_rules, skipped = parse_rule_lines(sup_path.read_text(encoding="utf-8"))
         if skipped:
             raise GenerateError(f"{name}: bad supplement lines: {skipped[:3]}")
         for kind, value in sup_rules:
             if covered_by(kind, value, suffix, exact):
-                supplement_stale += 1
                 continue
             rules.append((kind, value))
-            supplement_used += 1
+            sup_keys.add(norm(kind, value))
 
     deduped = {norm(k, v): (k, v) for k, v in rules}
     final = sorted(deduped.values(), key=sort_key)
+    # Count only rules that would be missing without the supplement.
+    supplement_used = len({k for k in sup_keys if k not in src_keys})
+    supplement_stale = len(sup_keys) - supplement_used
     if not final:
         raise GenerateError(f"{name}: produced no rules")
 
@@ -330,6 +366,20 @@ def build_category(cfg: dict, entry: dict, sha: str, now: str) -> dict:
                 raise GenerateError(
                     f"{name}: rule count dropped from {len(old_body)} to {len(new_body)}"
                 )
+            old_counts = {}
+            for line in old_header:
+                if line.startswith("# ") and ":" in line:
+                    key, _, val = line[2:].partition(":")
+                    if key in HEADER_ORDER and val.strip().isdigit():
+                        old_counts[key] = int(val)
+            new_counts: dict[str, int] = {}
+            for kind, _ in final:
+                new_counts[kind] = new_counts.get(kind, 0) + 1
+            for kind, old_n in old_counts.items():
+                if old_n >= 20 and new_counts.get(kind, 0) < old_n * MAX_SHRINK:
+                    raise GenerateError(
+                        f"{name}: {kind} dropped from {old_n} to {new_counts.get(kind, 0)}"
+                    )
 
     text = render(name, final, cfg, meta)
     out_path.write_text(text, encoding="utf-8")
