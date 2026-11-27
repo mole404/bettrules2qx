@@ -12,7 +12,6 @@
     { "name": "Direct", "geosite": ["geolocation-cn"], "geoip": [], "bootstrap": { "from": "Direct", "mode": "full" } },
     { "name": "iCloud", "geosite": ["icloud"], "geoip": [], "bootstrap": { "from": "iCloud", "mode": "diff" } },
     { "name": "Apple", "geosite": ["apple"], "geoip": ["apple"], "bootstrap": { "from": "Apple", "mode": "diff" } },
-    { "name": "WeChat", "geosite": ["tencent"], "geoip": [], "bootstrap": { "from": "WeChat", "mode": "diff" } },
     { "name": "Oracle", "geosite": ["oracle"], "geoip": [], "bootstrap": { "from": "Oracle", "mode": "diff" } },
     { "name": "AI", "geosite": ["category-ai-!cn"], "geoip": [] },
     { "name": "Google", "geosite": ["google"], "geoip": ["google"], "bootstrap": { "from": "Google", "mode": "diff" } },

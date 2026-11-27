@@ -23,7 +23,6 @@ SUMMARY.md                 各分类条数，每次生成时更新
 | Direct | `geolocation-cn` + 补充：例外直连域名 |
 | iCloud | `icloud` + 补充 |
 | Apple | `apple` + 补充，另含 `geoip/apple` 的 IP 段 |
-| WeChat | `tencent` + 补充 |
 | Oracle | `oracle` + 补充 |
 | AI | `category-ai-!cn` |
 | Google | `google` + 补充，另含 `geoip/google` 的 IP 段 |

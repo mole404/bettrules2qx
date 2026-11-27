@@ -1,11 +1,10 @@
 # Rule sets
 
-Generated 13 categories. Counts below are rules per file.
+Generated 12 categories. Counts below are rules per file.
 
 - **Direct**: 5711 rules (5493 from upstream, 218 from supplement, 3 regex dropped) — updated 2026-11-28 01:23:05
 - **iCloud**: 62 rules (52 from upstream, 10 from supplement, 0 regex dropped) — updated 2026-11-28 01:23:05
 - **Apple**: 1899 rules (1691 from upstream, 208 from supplement, 0 regex dropped) — updated 2026-11-28 01:23:05
-- **WeChat**: 693 rules (686 from upstream, 7 from supplement, 0 regex dropped) — updated 2026-11-28 01:23:05
 - **Oracle**: 27 rules (19 from upstream, 8 from supplement, 0 regex dropped) — updated 2026-11-28 01:23:05
 - **AI**: 219 rules (219 from upstream, 0 from supplement, 1 regex dropped) — updated 2026-11-28 01:23:05
 - **Google**: 2135 rules (2077 from upstream, 58 from supplement, 2 regex dropped) — updated 2026-11-28 01:23:05
