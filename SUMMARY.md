@@ -13,4 +13,4 @@ Generated 12 categories. Counts below are rules per file.
 - **Telegram**: 53 rules (33 from upstream, 20 from supplement, 0 regex dropped) — updated 2026-11-28 01:23:05
 - **GitHub**: 72 rules (66 from upstream, 6 from supplement, 0 regex dropped) — updated 2026-11-28 01:23:05
 - **Steam**: 108 rules (85 from upstream, 23 from supplement, 0 regex dropped) — updated 2026-11-28 01:23:05
-- **Proxy**: 36169 rules (35069 from upstream, 1100 from supplement, 151 regex dropped) — updated 2026-11-28 01:23:05
+- **Proxy**: 36172 rules (35072 from upstream, 1100 from supplement, 151 regex dropped) — updated 2026-11-29 01:41:14

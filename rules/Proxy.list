@@ -1,21 +1,22 @@
 # NAME: Proxy
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-11-28 01:23:05
-# SOURCE: appshubcc/bett-rules@3abd507
-# HOST: 71
+# UPDATED: 2026-11-29 01:41:14
+# SOURCE: appshubcc/bett-rules@dab7350
+# HOST: 72
 # HOST-KEYWORD: 26
-# HOST-SUFFIX: 35964
+# HOST-SUFFIX: 35966
 # IP-CIDR: 96
 # IP6-CIDR: 4
 # USER-AGENT: 8
-# TOTAL: 36169
+# TOTAL: 36172
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST,adobeereg.com,Proxy
 HOST,agb9r0ad.qllfkl.com,Proxy
 HOST,api.waqi.info,Proxy
 HOST,aqi.aqicn.org,Proxy
+HOST,aurora-customization-usw2.lithium.com,Proxy
 HOST,bbs.boingboing.net,Proxy
 HOST,bybit.ada.support,Proxy
 HOST,cbsi.live.ott.irdeto.com,Proxy
@@ -11827,6 +11828,7 @@ HOST-SUFFIX,dandanzan.com,Proxy
 HOST-SUFFIX,dangels.com,Proxy
 HOST-SUFFIX,danke4china.net,Proxy
 HOST-SUFFIX,danm8.com,Proxy
+HOST-SUFFIX,danmakus.com,Proxy
 HOST-SUFFIX,danmarkbeatsbydrdre.com,Proxy
 HOST-SUFFIX,danran.net,Proxy
 HOST-SUFFIX,dans.cc,Proxy
@@ -28952,6 +28954,7 @@ HOST-SUFFIX,soylentnews.org,Proxy
 HOST-SUFFIX,sp.cool,Proxy
 HOST-SUFFIX,spa177des.vip,Proxy
 HOST-SUFFIX,spacebattles.com,Proxy
+HOST-SUFFIX,spacedesk.net,Proxy
 HOST-SUFFIX,spaceexplored.com,Proxy
 HOST-SUFFIX,spacemail.com,Proxy
 HOST-SUFFIX,spaceship.com,Proxy
