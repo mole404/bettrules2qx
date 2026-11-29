@@ -1,6 +1,6 @@
 # Rule sets
 
-Generated 13 categories. Counts below are rules per file.
+Generated 14 categories. Counts below are rules per file.
 
 - **Direct**: 5711 rules (5493 from upstream, 218 from supplement, 3 unsupported dropped) — updated 2026-11-28 01:23:05
 - **iCloud**: 62 rules (52 from upstream, 10 from supplement, 0 unsupported dropped) — updated 2026-11-28 01:23:05
@@ -15,3 +15,4 @@ Generated 13 categories. Counts below are rules per file.
 - **Steam**: 108 rules (85 from upstream, 23 from supplement, 0 unsupported dropped) — updated 2026-11-28 01:23:05
 - **GlobalMedia**: 1928 rules (1928 from upstream, 0 from supplement, 25 unsupported dropped) — updated 2026-11-29 14:33:40
 - **Proxy**: 36172 rules (35072 from upstream, 1100 from supplement, 151 unsupported dropped) — updated 2026-11-29 01:41:14
+- **cn_ip**: 9691 rules (9691 from upstream, 0 from supplement, 0 unsupported dropped) — updated 2026-11-29 22:26:27

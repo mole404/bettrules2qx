@@ -25,6 +25,7 @@
       "min_rules": 1500,
       "list": { "repo": "LM-Firefly/Rules", "ref": "master", "path": "GlobalMedia.list" }
     },
-    { "name": "Proxy", "geosite": ["geolocation-!cn"], "geoip": [], "bootstrap": { "from": "Proxy", "mode": "diff" } }
+    { "name": "Proxy", "geosite": ["geolocation-!cn"], "geoip": [], "bootstrap": { "from": "Proxy", "mode": "diff" } },
+    { "name": "cn_ip", "geosite": [], "geoip": ["cn"], "min_rules": 9000 }
   ]
 }
