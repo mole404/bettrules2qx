@@ -20,6 +20,11 @@
     { "name": "Telegram", "geosite": ["telegram"], "geoip": ["telegram"], "bootstrap": { "from": "Telegram", "mode": "diff" } },
     { "name": "GitHub", "geosite": ["github"], "geoip": [], "bootstrap": { "from": "GitHub", "mode": "diff" } },
     { "name": "Steam", "geosite": ["steam"], "geoip": ["steam"], "bootstrap": { "from": "Steam", "mode": "diff" } },
+    {
+      "name": "GlobalMedia",
+      "min_rules": 1500,
+      "list": { "repo": "LM-Firefly/Rules", "ref": "master", "path": "GlobalMedia.list" }
+    },
     { "name": "Proxy", "geosite": ["geolocation-!cn"], "geoip": [], "bootstrap": { "from": "Proxy", "mode": "diff" } }
   ]
 }

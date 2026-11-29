@@ -31,11 +31,13 @@ SUMMARY.md                 各分类条数，每次生成时更新
 | Telegram | `telegram` + 补充，另含 `geoip/telegram` 的 IP 段 |
 | GitHub | `github` + 补充 |
 | Steam | `steam` + 补充，另含 `geoip/steam` 的 IP 段 |
+| GlobalMedia | 第三方列表 [LM-Firefly/Rules](https://github.com/LM-Firefly/Rules) 的 `GlobalMedia.list`，域名与 IP 一起转换 |
 | Proxy | `geolocation-!cn` + 补充 |
 
 ## 已知差异
 
-- **主机正则无法转换**：上游 `DOMAIN-REGEX` 在 Quantumult X 里没有对应规则类型，会被丢弃并计入生成日志。当前丢弃数量：`Proxy` 151 条、`Direct` 3 条、`Google` 2 条、`AI` 1 条，其余分类为 0。
+- **部分类型无法转换**：`DOMAIN-REGEX`（上游 geosite）和 `PROCESS-NAME`（第三方列表里的进程名，如 `tv.danmaku.bili`）在 Quantumult X 里都没有对应规则类型，会被丢弃并计入生成日志。当前丢弃数量：`Proxy` 151 条正则、`GlobalMedia` 25 条进程名、`Direct` 3 条、`Google` 2 条、`AI` 1 条，其余分类为 0。
+- **`GlobalMedia` 的上游是第三方仓库**：它不是从 bett-rules 转换来的，而是直接转换 LM-Firefly/Rules 的同名列表（1928 条，含 304 条 IPv4 与 200 条 IPv6 网段）。该上游未声明开源许可证，这里按原样引用并注明出处。
 - **IP 规则会触发 DNS**：Quantumult X 没有 `no-resolve` 参数，IP 类规则遇到域名请求时会先做一次本地 DNS 查询。这是客户端限制，不是转换问题。
 - **条数比原上游的同类规则集多**：`geolocation-!cn`、`geolocation-cn` 是覆盖面很广的集合，换成它们会让个别文件明显变大——`Proxy` 36,169 条、`Direct` 5,711 条，而按服务名整理的分类通常在几十到两千条之间。规则匹配是按类型和顺序走的，条数本身不是主要开销，但如果你只想覆盖特定站点，可以只引用需要的分类。
 - **`Proxy` 要排在所有分类之后引用**：它来自上游 `geolocation-!cn`（全部非中国大陆域名），里面有 **841 个单标签后缀**（`ac`、`uk`、`abbott` 这类 TLD 与品牌后缀），会命中该后缀下的所有子域。
@@ -43,10 +45,12 @@ SUMMARY.md                 各分类条数，每次生成时更新
 
 ## 更新方式
 
-`.github/workflows/update.yml` 每天北京时间 17:30 运行一次，也可以手动触发。只有产物内容真的变了才会提交，规则没变化的日子不留空提交。`UPDATED` 记录的是该文件内容最后一次变化的时间（UTC+8），不是本次运行时间。
+`.github/workflows/update.yml` 每天北京时间 13:33 运行一次，也可以手动触发。只有产物内容真的变了才会提交，规则没变化的日子不留空提交。`UPDATED` 记录的是该文件内容最后一次变化的时间（UTC+8），不是本次运行时间。
 
 生成过程带校验：上游出现未知的规则类型、任一分类产出为空、或某个分类的规则数相比上次下降超过 30%，构建直接失败并且不提交，仓库保持上一次的完整规则集。
 
 ## 许可
 
-本仓库的规则数据来自 [appshubcc/bett-rules](https://github.com/appshubcc/bett-rules)（GPL-3.0），转换产物同样以 **GPL-3.0** 发布，见 [LICENSE](LICENSE)。
+本仓库的转换脚本与除 `GlobalMedia` 外的规则数据来自 [appshubcc/bett-rules](https://github.com/appshubcc/bett-rules)（GPL-3.0），以 **GPL-3.0** 发布，见 [LICENSE](LICENSE)。
+
+`rules/GlobalMedia.list` 转换自 [LM-Firefly/Rules](https://github.com/LM-Firefly/Rules)，该仓库未声明许可证；如果上游后续补充许可条款，以上游为准。

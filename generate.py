@@ -17,6 +17,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -57,6 +58,20 @@ CLASSICAL_TYPES = {
     "DOMAIN-WILDCARD": "HOST-WILDCARD",
     "DOMAIN-KEYWORD": "HOST-KEYWORD",
     "DOMAIN-REGEX": None,
+}
+# Third-party Clash/Surge style list -> QX type. None means "no equivalent in QX"
+# and the line is dropped (and counted) rather than aborting the build.
+LIST_TYPES = {
+    "DOMAIN": "HOST",
+    "DOMAIN-SUFFIX": "HOST-SUFFIX",
+    "DOMAIN-WILDCARD": "HOST-WILDCARD",
+    "DOMAIN-KEYWORD": "HOST-KEYWORD",
+    "USER-AGENT": "USER-AGENT",
+    "IP-CIDR": "IP-CIDR",
+    "IP-CIDR6": "IP6-CIDR",
+    "IP6-CIDR": "IP6-CIDR",
+    "PROCESS-NAME": None,
+    "URL-REGEX": None,
 }
 DOMAIN_TYPES = {"HOST", "HOST-SUFFIX", "HOST-WILDCARD", "HOST-KEYWORD"}
 MAX_SHRINK = 0.7  # refuse to publish a category that lost more than 30% of its rules
@@ -202,6 +217,51 @@ def parse_rule_lines(text: str) -> tuple[list[tuple[str, str]], list[str]]:
     return rules, skipped
 
 
+def parse_list(text: str) -> tuple[list[tuple[str, str]], list[str], list[str]]:
+    """Parse a third-party Clash/Surge list. Returns (rules, dropped, unknown).
+
+    Extra columns such as ``no-resolve`` are ignored on purpose: every file this
+    repo publishes uses the plain ``TYPE,value,policy`` shape, same as the rule
+    sets it replaces.
+    """
+    rules: list[tuple[str, str]] = []
+    dropped: list[str] = []
+    unknown: list[str] = []
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line or line.startswith(("#", ";", "//")):
+            continue
+        parts = [p.strip() for p in line.split(",")]
+        if len(parts) < 2 or not parts[1]:
+            unknown.append(line)
+            continue
+        label = parts[0].upper()
+        if label not in LIST_TYPES:
+            unknown.append(line)
+            continue
+        kind = LIST_TYPES[label]
+        if kind is None:
+            dropped.append(line)
+            continue
+        value = parts[1].lower() if kind in DOMAIN_TYPES else parts[1]
+        validate(kind, value, "list")
+        rules.append((kind, value))
+    return rules, dropped, unknown
+
+
+def commit_sha(repo: str, ref: str, path: str) -> str:
+    """SHA of the last commit that touched ``path`` (provenance for outside lists)."""
+    api = (
+        f"https://api.github.com/repos/{repo}/commits"
+        f"?sha={ref}&path={urllib.parse.quote(path)}&per_page=1"
+    )
+    try:
+        data = json.loads(fetch(api, attempts=1))
+        return data[0]["sha"][:7]
+    except Exception:  # noqa: BLE001 - provenance is best effort
+        return "unknown"
+
+
 def norm(kind: str, value: str) -> tuple[str, str]:
     return kind, value.lower() if kind in DOMAIN_TYPES else value
 
@@ -302,6 +362,17 @@ def build_category(cfg: dict, entry: dict, sha: str, now: str) -> dict:
     dropped: list[str] = []
     unknown: list[str] = []
 
+    ext = entry.get("list")
+    if ext:
+        url = f"https://raw.githubusercontent.com/{ext['repo']}/{ext['ref']}/{ext['path']}"
+        got, drop, unk = parse_list(fetch(url))
+        rules += got
+        dropped += drop
+        unknown += [f"{ext['path']}: {line}" for line in unk]
+        source = f"{ext['repo']}@{commit_sha(ext['repo'], ext['ref'], ext['path'])}"
+    else:
+        source = f"{cfg['upstream']['repo']}@{sha}"
+
     for geo in entry.get("geosite", []):
         text = fetch(raw_url(cfg, f"{cfg['upstream']['geosite']}/{geo}.list"))
         got, drop, unk = parse_classical(text)
@@ -342,8 +413,11 @@ def build_category(cfg: dict, entry: dict, sha: str, now: str) -> dict:
     supplement_stale = len(sup_keys) - supplement_used
     if not final:
         raise GenerateError(f"{name}: produced no rules")
+    floor = entry.get("min_rules")
+    if floor and len(final) < floor:
+        raise GenerateError(f"{name}: only {len(final)} rules, below the floor of {floor}")
 
-    meta = {"updated": now, "source": f"{cfg['upstream']['repo']}@{sha}"}
+    meta = {"updated": now, "source": source}
     out_dir = ROOT / cfg["output"]
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"{name}.list"
@@ -391,7 +465,7 @@ def build_category(cfg: dict, entry: dict, sha: str, now: str) -> dict:
         "from_source": before,
         "from_supplement": supplement_used,
         "supplement_stale": supplement_stale,
-        "dropped_regex": len(dropped),
+        "dropped_unsupported": len(dropped),
         "updated": meta["updated"],
         "path": out_path.relative_to(ROOT),
     }
@@ -451,7 +525,7 @@ def write_summary(rows: list[dict]) -> None:
         lines.append(
             f"- **{row['name']}**: {row['total']} rules "
             f"({row['from_source']} from upstream, {row['from_supplement']} from supplement, "
-            f"{row['dropped_regex']} regex dropped) — updated {row['updated']}"
+            f"{row['dropped_unsupported']} unsupported dropped) — updated {row['updated']}"
         )
     SUMMARY_PATH.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -487,7 +561,7 @@ def main() -> int:
         log(
             f"{row['name']:<10} {row['total']:>6} rules "
             f"(upstream {row['from_source']}, supplement {row['from_supplement']}, "
-            f"dropped regex {row['dropped_regex']})"
+            f"dropped unsupported {row['dropped_unsupported']})"
         )
 
     if failures:
