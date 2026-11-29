@@ -418,6 +418,8 @@ def build_category(cfg: dict, entry: dict, sha: str, now: str) -> dict:
     supplement_stale = len(sup_keys) - supplement_used
     if not final:
         raise GenerateError(f"{name}: produced no rules")
+    if entry.get("no_ip") and any(k in ("IP-CIDR", "IP6-CIDR") for k, _ in final):
+        raise GenerateError(f"{name}: IP rules are not allowed in this category")
     floor = entry.get("min_rules")
     if floor and len(final) < floor:
         raise GenerateError(f"{name}: only {len(final)} rules, below the floor of {floor}")
