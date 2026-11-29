@@ -25,6 +25,8 @@ jobs:
           python-version: "3.12"
 
       - name: Generate rule sets
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 generate.py
 
       - name: Commit if changed

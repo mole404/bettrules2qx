@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import ipaddress
 import json
+import os
 import re
 import sys
 import time
@@ -90,13 +91,17 @@ def log(msg: str) -> None:
     print(msg, flush=True)
 
 
+TOKEN = os.environ.get("GITHUB_TOKEN", "")
+
+
 def fetch(url: str, attempts: int = 3) -> str:
     last = None
     for i in range(attempts):
         try:
-            req = urllib.request.Request(
-                url, headers={"User-Agent": "bettrules2qx/1.0 (+github actions)"}
-            )
+            headers = {"User-Agent": "bettrules2qx/1.0 (+github actions)"}
+            if TOKEN and url.startswith("https://api.github.com/"):
+                headers["Authorization"] = f"Bearer {TOKEN}"
+            req = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(req, timeout=45) as resp:
                 payload = resp.read()
             try:
