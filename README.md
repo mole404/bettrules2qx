@@ -34,6 +34,7 @@ SUMMARY.md                 各分类条数，每次生成时更新
 | GlobalMedia | 第三方列表 [LM-Firefly/Rules](https://github.com/LM-Firefly/Rules) 的 `GlobalMedia.list`，域名与 IP 一起转换 |
 | Proxy | `geolocation-!cn` + 补充（不含 IP 规则，IP 直连一律交给 `cn_ip`） |
 | cn_ip | `geo/geoip/cn.list`，中国大陆 IP 段（纯 CIDR，6269 条 IPv4 + 3422 条 IPv6），用来替代 QX 原生 `geoip, cn` 本地规则 |
+| Private | `private`，路由器与内网设备管理页域名（纯域名，132 条） |
 
 ## 已知差异
 
