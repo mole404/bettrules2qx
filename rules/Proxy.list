@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-11-29 22:58:39
-# SOURCE: appshubcc/bett-rules@c1a7c3b
+# UPDATED: 2026-11-30 12:23:46
+# SOURCE: appshubcc/bett-rules@0d57ab8
 # HOST: 72
 # HOST-KEYWORD: 26
-# HOST-SUFFIX: 35966
+# HOST-SUFFIX: 35967
 # USER-AGENT: 8
-# TOTAL: 36072
+# TOTAL: 36073
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST,adobeereg.com,Proxy
@@ -28763,6 +28763,7 @@ HOST-SUFFIX,sndh17.com,Proxy
 HOST-SUFFIX,sneakme.net,Proxy
 HOST-SUFFIX,snjulebu.com,Proxy
 HOST-SUFFIX,snk-corp.info,Proxy
+HOST-SUFFIX,snkesports.com,Proxy
 HOST-SUFFIX,snkplaymore.info,Proxy
 HOST-SUFFIX,snow.me,Proxy
 HOST-SUFFIX,snowcorp.com,Proxy

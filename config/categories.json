@@ -20,6 +20,7 @@
     { "name": "Telegram", "geosite": ["telegram"], "geoip": ["telegram"], "bootstrap": { "from": "Telegram", "mode": "diff" } },
     { "name": "GitHub", "geosite": ["github"], "geoip": [], "bootstrap": { "from": "GitHub", "mode": "diff" } },
     { "name": "Steam", "geosite": ["steam"], "geoip": ["steam"], "bootstrap": { "from": "Steam", "mode": "diff" } },
+    { "name": "Bilibili", "geosite": ["bilibili"], "geoip": ["bilibili"], "min_rules": 40 },
     {
       "name": "GlobalMedia",
       "min_rules": 1500,

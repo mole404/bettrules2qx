@@ -1,0 +1,65 @@
+# NAME: Bilibili
+# AUTHOR: mole404
+# REPO: https://github.com/mole404/bettrules2qx
+# UPDATED: 2026-11-30 12:23:46
+# SOURCE: appshubcc/bett-rules@0d57ab8
+# HOST: 1
+# HOST-SUFFIX: 52
+# IP-CIDR: 1
+# IP6-CIDR: 1
+# TOTAL: 55
+HOST,upos-hz-mirrorakam.akamaized.net,Bilibili
+HOST-SUFFIX,acg.tv,Bilibili
+HOST-SUFFIX,acgvideo.com,Bilibili
+HOST-SUFFIX,animetamashi.cn,Bilibili
+HOST-SUFFIX,animetamashi.com,Bilibili
+HOST-SUFFIX,anitama.cn,Bilibili
+HOST-SUFFIX,anitama.net,Bilibili
+HOST-SUFFIX,b23.tv,Bilibili
+HOST-SUFFIX,bigfun.cn,Bilibili
+HOST-SUFFIX,bigfunapp.cn,Bilibili
+HOST-SUFFIX,bili22.cn,Bilibili
+HOST-SUFFIX,bili2233.cn,Bilibili
+HOST-SUFFIX,bili23.cn,Bilibili
+HOST-SUFFIX,bili33.cn,Bilibili
+HOST-SUFFIX,biliapi.com,Bilibili
+HOST-SUFFIX,biliapi.net,Bilibili
+HOST-SUFFIX,bilibili.cc,Bilibili
+HOST-SUFFIX,bilibili.cn,Bilibili
+HOST-SUFFIX,bilibili.com,Bilibili
+HOST-SUFFIX,bilibili.net,Bilibili
+HOST-SUFFIX,bilibili.tv,Bilibili
+HOST-SUFFIX,bilibiligame.cn,Bilibili
+HOST-SUFFIX,bilibiligame.co,Bilibili
+HOST-SUFFIX,bilibiligame.net,Bilibili
+HOST-SUFFIX,bilibilipay.cn,Bilibili
+HOST-SUFFIX,bilibilipay.com,Bilibili
+HOST-SUFFIX,bilicdn1.com,Bilibili
+HOST-SUFFIX,bilicdn2.com,Bilibili
+HOST-SUFFIX,bilicdn3.com,Bilibili
+HOST-SUFFIX,bilicdn4.com,Bilibili
+HOST-SUFFIX,bilicdn5.com,Bilibili
+HOST-SUFFIX,bilicomic.com,Bilibili
+HOST-SUFFIX,bilicomics.com,Bilibili
+HOST-SUFFIX,biligame.co,Bilibili
+HOST-SUFFIX,biligame.com,Bilibili
+HOST-SUFFIX,biligame.net,Bilibili
+HOST-SUFFIX,biligo.com,Bilibili
+HOST-SUFFIX,biliimg.com,Bilibili
+HOST-SUFFIX,biliintl.com,Bilibili
+HOST-SUFFIX,bilivideo.cn,Bilibili
+HOST-SUFFIX,bilivideo.com,Bilibili
+HOST-SUFFIX,bilivideo.net,Bilibili
+HOST-SUFFIX,dreamcast.hk,Bilibili
+HOST-SUFFIX,hdslb.com,Bilibili
+HOST-SUFFIX,hdslb.org,Bilibili
+HOST-SUFFIX,huasheng.cn,Bilibili
+HOST-SUFFIX,im9.com,Bilibili
+HOST-SUFFIX,maoer.com,Bilibili
+HOST-SUFFIX,maoercdn.com,Bilibili
+HOST-SUFFIX,mincdn.com,Bilibili
+HOST-SUFFIX,missevan.com,Bilibili
+HOST-SUFFIX,updream.cn,Bilibili
+HOST-SUFFIX,yo9.com,Bilibili
+IP-CIDR,103.151.150.0/23,Bilibili
+IP6-CIDR,2001:df3:c680::/44,Bilibili

@@ -31,6 +31,7 @@ SUMMARY.md                 各分类条数，每次生成时更新
 | Telegram | `telegram` + 补充，另含 `geoip/telegram` 的 IP 段 |
 | GitHub | `github` + 补充 |
 | Steam | `steam` + 补充，另含 `geoip/steam` 的 IP 段 |
+| Bilibili | `bilibili` + `geoip/bilibili`，B 站域名 53 条与 IP 段 2 条 |
 | GlobalMedia | 第三方列表 [LM-Firefly/Rules](https://github.com/LM-Firefly/Rules) 的 `GlobalMedia.list`，域名与 IP 一起转换 |
 | Proxy | `geolocation-!cn` + 补充（不含 IP 规则，IP 直连一律交给 `cn_ip`） |
 | cn_ip | `geo/geoip/cn.list`，中国大陆 IP 段（纯 CIDR，6269 条 IPv4 + 3422 条 IPv6），用来替代 QX 原生 `geoip, cn` 本地规则 |
@@ -44,6 +45,7 @@ SUMMARY.md                 各分类条数，每次生成时更新
 - **条数比原上游的同类规则集多**：`geolocation-!cn`、`geolocation-cn` 是覆盖面很广的集合，换成它们会让个别文件明显变大——`Proxy` 36,169 条、`Direct` 5,711 条，而按服务名整理的分类通常在几十到两千条之间。规则匹配是按类型和顺序走的，条数本身不是主要开销，但如果你只想覆盖特定站点，可以只引用需要的分类。
 - **`Proxy` 里不放 IP 规则**：构建时如果出现 `IP-CIDR` / `IP6-CIDR` 会直接失败，IP 类规则统一由 `cn_ip` 承担，避免同一台机器上有两套国内 IP 判断互相抢匹配。
 - **`cn_ip` 要排在 `Proxy` 之后引用**：它是 IP 类兜底（国内 IP 直连），放在中间会抢掉后面规则集里的 IP 规则。
+- **`Bilibili` 要排在 `GlobalMedia` 之前引用**：`GlobalMedia` 里也含 `bilibili.com`、`acgvideo.com` 等条目，排在它后面这个分类会被抢先命中而失效。
 - **`Proxy` 要排在所有分类之后引用**：它来自上游 `geolocation-!cn`（全部非中国大陆域名），里面有 **841 个单标签后缀**（`ac`、`uk`、`abbott` 这类 TLD 与品牌后缀），会命中该后缀下的所有子域。
 - **`supplement/` 的作用**：上游没有、但本地需要保留的规则写在这里，例如支付、登录、私有 CDN 这类域名。生成时按「类型 + 值」合并并自动去重；如果某条规则后来被上游收录，它会自动被识别为重复而只保留一条。
 
