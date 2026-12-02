@@ -2,8 +2,8 @@ name: update
 
 on:
   schedule:
-    # 04:39 UTC = 12:39 Asia/Shanghai
-    - cron: "39 4 * * *"
+    # 04:30 UTC = 12:30 Asia/Shanghai
+    - cron: "30 4 * * *"
   workflow_dispatch:
 
 permissions:
