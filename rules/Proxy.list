@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-11-30 12:23:46
-# SOURCE: appshubcc/bett-rules@0d57ab8
+# UPDATED: 2026-12-04 13:25:02
+# SOURCE: appshubcc/bett-rules@68bbf35
 # HOST: 72
 # HOST-KEYWORD: 26
-# HOST-SUFFIX: 35967
+# HOST-SUFFIX: 35969
 # USER-AGENT: 8
-# TOTAL: 36073
+# TOTAL: 36075
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST,adobeereg.com,Proxy
@@ -6066,6 +6066,7 @@ HOST-SUFFIX,aliasvisualizationstudio.com,Proxy
 HOST-SUFFIX,aliaswavefront.com,Proxy
 HOST-SUFFIX,alibabacloud.com,Proxy
 HOST-SUFFIX,alibabacloud.com.hk,Proxy
+HOST-SUFFIX,alibabacloudsso.com,Proxy
 HOST-SUFFIX,alicesw.com,Proxy
 HOST-SUFFIX,alicloud.com,Proxy
 HOST-SUFFIX,aliengu.com,Proxy
@@ -25323,6 +25324,7 @@ HOST-SUFFIX,payserve.com,Proxy
 HOST-SUFFIX,paysitesreviews.net,Proxy
 HOST-SUFFIX,paywb.com,Proxy
 HOST-SUFFIX,payypal.com,Proxy
+HOST-SUFFIX,payzonaecom.com,Proxy
 HOST-SUFFIX,pbabes.com,Proxy
 HOST-SUFFIX,pbaidai.xyz,Proxy
 HOST-SUFFIX,pbjar1205.pro,Proxy

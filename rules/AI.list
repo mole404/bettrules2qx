@@ -1,11 +1,11 @@
 # NAME: AI
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-11-28 01:23:05
-# SOURCE: appshubcc/bett-rules@3abd507
+# UPDATED: 2026-12-04 13:25:02
+# SOURCE: appshubcc/bett-rules@68bbf35
 # HOST: 37
-# HOST-SUFFIX: 182
-# TOTAL: 219
+# HOST-SUFFIX: 186
+# TOTAL: 223
 HOST,ai.google.dev,AI
 HOST,alkalicore-pa.clients6.google.com,AI
 HOST,alkalimakersuite-pa.clients6.google.com,AI
@@ -44,9 +44,11 @@ HOST,production-openaicom-storage.azureedge.net,AI
 HOST,servd-anthropic-website.b-cdn.net,AI
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,AI
 HOST-SUFFIX,agentclientprotocol.com,AI
+HOST-SUFFIX,ai.meta.com,AI
 HOST-SUFFIX,ai.studio,AI
 HOST-SUFFIX,aicode.googleapis.com,AI
 HOST-SUFFIX,aida.googleapis.com,AI
+HOST-SUFFIX,aidemos.meta.com,AI
 HOST-SUFFIX,aisandbox-pa.googleapis.com,AI
 HOST-SUFFIX,aistudio.google.com,AI
 HOST-SUFFIX,ant.dev,AI
@@ -159,6 +161,7 @@ HOST-SUFFIX,labs.google.com,AI
 HOST-SUFFIX,labstailwind.pa.googleapis.com,AI
 HOST-SUFFIX,langchain.com,AI
 HOST-SUFFIX,liveperson.net,AI
+HOST-SUFFIX,llama.com,AI
 HOST-SUFFIX,lmstudio.ai,AI
 HOST-SUFFIX,lovart.ai,AI
 HOST-SUFFIX,lpsnmedia.net,AI
@@ -219,6 +222,7 @@ HOST-SUFFIX,trae.ai,AI
 HOST-SUFFIX,tripo3d.ai,AI
 HOST-SUFFIX,turn.livekit.cloud,AI
 HOST-SUFFIX,typesafe.ai,AI
+HOST-SUFFIX,vibes.ai,AI
 HOST-SUFFIX,windsurf.build,AI
 HOST-SUFFIX,windsurf.com,AI
 HOST-SUFFIX,x.ai,AI
