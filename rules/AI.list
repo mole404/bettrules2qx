@@ -1,11 +1,11 @@
 # NAME: AI
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-04 13:25:02
-# SOURCE: appshubcc/bett-rules@68bbf35
-# HOST: 37
-# HOST-SUFFIX: 186
-# TOTAL: 223
+# UPDATED: 2026-12-05 21:33:00
+# SOURCE: appshubcc/bett-rules@7a7fe67
+# HOST: 39
+# HOST-SUFFIX: 188
+# TOTAL: 227
 HOST,ai.google.dev,AI
 HOST,alkalicore-pa.clients6.google.com,AI
 HOST,alkalimakersuite-pa.clients6.google.com,AI
@@ -29,6 +29,8 @@ HOST,http-intake.logs.us5.datadoghq.com,AI
 HOST,notebooklm-pa.googleapis.com,AI
 HOST,notebooklm.googleapis.com,AI
 HOST,o1158394.ingest.us.sentry.io,AI
+HOST,o207216.ingest.sentry.io,AI
+HOST,o207216.ingest.us.sentry.io,AI
 HOST,o33249.ingest.sentry.io,AI
 HOST,o33249.ingest.us.sentry.io,AI
 HOST,openai.qualtrics.com,AI
@@ -195,6 +197,7 @@ HOST-SUFFIX,opal.google.com,AI
 HOST-SUFFIX,openai.com,AI
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,AI
 HOST-SUFFIX,openai.org,AI
+HOST-SUFFIX,openaimerge.com,AI
 HOST-SUFFIX,openart.ai,AI
 HOST-SUFFIX,openclaw.ai,AI
 HOST-SUFFIX,opencode.ai,AI
@@ -210,6 +213,7 @@ HOST-SUFFIX,pplx.ai,AI
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,AI
 HOST-SUFFIX,qoder.com,AI
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,AI
+HOST-SUFFIX,searchgpt.com,AI
 HOST-SUFFIX,sider.ai,AI
 HOST-SUFFIX,sora.com,AI
 HOST-SUFFIX,spicywriter.com,AI
