@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-06 21:46:45
-# SOURCE: appshubcc/bett-rules@c87df40
-# HOST: 72
+# UPDATED: 2026-12-11 03:57:22
+# SOURCE: appshubcc/bett-rules@97671f7
+# HOST: 74
 # HOST-KEYWORD: 26
 # HOST-SUFFIX: 35977
 # USER-AGENT: 8
-# TOTAL: 36083
+# TOTAL: 36085
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST,adobeereg.com,Proxy
@@ -72,8 +72,10 @@ HOST,rsshub.rssforever.com,Proxy
 HOST,rsshub.umzzz.com,Proxy
 HOST,rsshub.woodland.cafe,Proxy
 HOST,rsshub2.asailor.org,Proxy
+HOST,stdtime.gov.hk,Proxy
 HOST,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com,Proxy
 HOST,supercell.helpshift.com,Proxy
+HOST,time.hko.hk,Proxy
 HOST,ubisoft.siteintercept.qualtrics.com,Proxy
 HOST,vsmarketplacebadge.apphb.com,Proxy
 HOST,widgets.stripst.com,Proxy

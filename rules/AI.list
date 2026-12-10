@@ -1,11 +1,11 @@
 # NAME: AI
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-05 21:33:00
-# SOURCE: appshubcc/bett-rules@7a7fe67
+# UPDATED: 2026-12-11 03:57:22
+# SOURCE: appshubcc/bett-rules@97671f7
 # HOST: 39
-# HOST-SUFFIX: 188
-# TOTAL: 227
+# HOST-SUFFIX: 190
+# TOTAL: 229
 HOST,ai.google.dev,AI
 HOST,alkalicore-pa.clients6.google.com,AI
 HOST,alkalimakersuite-pa.clients6.google.com,AI
@@ -212,6 +212,8 @@ HOST-SUFFIX,poecdn.net,AI
 HOST-SUFFIX,pplx.ai,AI
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,AI
 HOST-SUFFIX,qoder.com,AI
+HOST-SUFFIX,qwen.ai,AI
+HOST-SUFFIX,qwenlm.ai,AI
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,AI
 HOST-SUFFIX,searchgpt.com,AI
 HOST-SUFFIX,sider.ai,AI

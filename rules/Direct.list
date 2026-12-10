@@ -1,13 +1,13 @@
 # NAME: Direct
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-04 13:25:02
-# SOURCE: appshubcc/bett-rules@68bbf35
+# UPDATED: 2026-12-11 03:57:22
+# SOURCE: appshubcc/bett-rules@97671f7
 # HOST: 98
 # HOST-KEYWORD: 36
-# HOST-SUFFIX: 5692
+# HOST-SUFFIX: 5691
 # USER-AGENT: 1
-# TOTAL: 5827
+# TOTAL: 5826
 HOST,ad.10010.com,Direct
 HOST,ai.zhaomi.cn,Direct
 HOST,ain.bgm.tv,Direct
@@ -4088,6 +4088,7 @@ HOST-SUFFIX,qingsongchou.com,Direct
 HOST-SUFFIX,qingstor.com,Direct
 HOST-SUFFIX,qingting.fm,Direct
 HOST-SUFFIX,qingtingai.net,Direct
+HOST-SUFFIX,qingtingfm.com,Direct
 HOST-SUFFIX,qiniu.com,Direct
 HOST-SUFFIX,qiniucdn.com,Direct
 HOST-SUFFIX,qiniudn.com,Direct
@@ -4155,8 +4156,6 @@ HOST-SUFFIX,qwdjapp.com,Direct
 HOST-SUFFIX,qweather.com,Direct
 HOST-SUFFIX,qweather.net,Direct
 HOST-SUFFIX,qweatherapi.com,Direct
-HOST-SUFFIX,qwen.ai,Direct
-HOST-SUFFIX,qwenlm.ai,Direct
 HOST-SUFFIX,qwps.cn,Direct
 HOST-SUFFIX,qyer.com,Direct
 HOST-SUFFIX,qyerstatic.com,Direct
