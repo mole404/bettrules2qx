@@ -1,11 +1,11 @@
 # NAME: cn_ip
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-10 02:08:37
-# SOURCE: appshubcc/bett-rules@d9fc087
-# IP-CIDR: 6148
+# UPDATED: 2026-12-12 05:08:33
+# SOURCE: appshubcc/bett-rules@ee6378d
+# IP-CIDR: 6149
 # IP6-CIDR: 3225
-# TOTAL: 9373
+# TOTAL: 9374
 IP-CIDR,1.0.1.0/24,cn_ip
 IP-CIDR,1.0.2.0/23,cn_ip
 IP-CIDR,1.0.32.0/19,cn_ip
@@ -947,6 +947,7 @@ IP-CIDR,103.220.120.0/21,cn_ip
 IP-CIDR,103.220.128.0/20,cn_ip
 IP-CIDR,103.220.144.0/21,cn_ip
 IP-CIDR,103.220.152.0/22,cn_ip
+IP-CIDR,103.220.156.0/23,cn_ip
 IP-CIDR,103.220.160.0/19,cn_ip
 IP-CIDR,103.220.192.0/21,cn_ip
 IP-CIDR,103.220.200.0/22,cn_ip

@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-11 03:57:22
-# SOURCE: appshubcc/bett-rules@97671f7
+# UPDATED: 2026-12-12 05:08:33
+# SOURCE: appshubcc/bett-rules@ee6378d
 # HOST: 74
 # HOST-KEYWORD: 26
-# HOST-SUFFIX: 35977
+# HOST-SUFFIX: 35978
 # USER-AGENT: 8
-# TOTAL: 36085
+# TOTAL: 36086
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST,adobeereg.com,Proxy
@@ -9754,6 +9754,7 @@ HOST-SUFFIX,buycheapbeatsbydreshop.com,Proxy
 HOST-SUFFIX,buycheapbeatsdreuk.com,Proxy
 HOST-SUFFIX,buydrdrebeatbox.com,Proxy
 HOST-SUFFIX,buyfast-paysmart.net,Proxy
+HOST-SUFFIX,buygpt.pro,Proxy
 HOST-SUFFIX,buyingfacebooklikes.com,Proxy
 HOST-SUFFIX,buyitnow.com,Proxy
 HOST-SUFFIX,buyitnow.net,Proxy

@@ -15,6 +15,6 @@ Generated 16 categories. Counts below are rules per file.
 - **Steam**: 108 rules (85 from upstream, 23 from supplement, 0 unsupported dropped) — updated 2026-11-28 01:23:05
 - **Bilibili**: 55 rules (55 from upstream, 0 from supplement, 0 unsupported dropped) — updated 2026-11-30 12:23:46
 - **GlobalMedia**: 1928 rules (1928 from upstream, 0 from supplement, 25 unsupported dropped) — updated 2026-11-29 14:33:40
-- **Proxy**: 36085 rules (35085 from upstream, 1000 from supplement, 151 unsupported dropped) — updated 2026-12-11 03:57:22
-- **cn_ip**: 9373 rules (9373 from upstream, 0 from supplement, 0 unsupported dropped) — updated 2026-12-10 02:08:37
+- **Proxy**: 36086 rules (35086 from upstream, 1000 from supplement, 151 unsupported dropped) — updated 2026-12-12 05:08:33
+- **cn_ip**: 9374 rules (9374 from upstream, 0 from supplement, 0 unsupported dropped) — updated 2026-12-12 05:08:33
 - **Private**: 132 rules (132 from upstream, 0 from supplement, 1 unsupported dropped) — updated 2026-11-29 23:41:42
