@@ -1,21 +1,25 @@
 # NAME: Google
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-04 13:25:02
-# SOURCE: appshubcc/bett-rules@68bbf35
-# HOST: 239
+# UPDATED: 2026-12-13 03:54:06
+# SOURCE: appshubcc/bett-rules@86826ef
+# HOST: 245
 # HOST-KEYWORD: 5
 # HOST-SUFFIX: 890
 # IP-CIDR: 917
 # IP6-CIDR: 84
 # USER-AGENT: 3
-# TOTAL: 2138
+# TOTAL: 2144
 HOST,2mdn-cn.net,Google
 HOST,2mdn.net,Google
 HOST,admob-cn.com,Google
 HOST,adservice.google.com,Google
 HOST,ai.google.dev,Google
+HOST,aicode.clients.google.com,Google
+HOST,aicode.clients6.google.com,Google
+HOST,alkalicore-pa.clients.google.com,Google
 HOST,alkalicore-pa.clients6.google.com,Google
+HOST,alkalimakersuite-pa.clients.google.com,Google
 HOST,alkalimakersuite-pa.clients6.google.com,Google
 HOST,alt1-mtalk.google.com,Google
 HOST,alt2-mtalk.google.com,Google
@@ -29,6 +33,7 @@ HOST,analytics.google.com,Google
 HOST,android.googlesource.com,Google
 HOST,antigravity-pa.googleapis.com,Google
 HOST,antigravity.googleapis.com,Google
+HOST,antigravity.static.usercontent.goog,Google
 HOST,app-analytics-services.com,Google
 HOST,app-measurement-cn.com,Google
 HOST,app-measurement.com,Google
@@ -240,6 +245,7 @@ HOST,tools.google.com,Google
 HOST,update.crashlytics.com,Google
 HOST,update.googleapis.com,Google
 HOST,wear.googleapis.com,Google
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,Google
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Google
 HOST,www-google-analytics.l.google.com,Google
 HOST,www-googletagmanager.l.google.com,Google
