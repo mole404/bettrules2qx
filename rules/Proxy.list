@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-12 05:08:33
-# SOURCE: appshubcc/bett-rules@ee6378d
+# UPDATED: 2026-12-14 03:19:26
+# SOURCE: appshubcc/bett-rules@1d0ea4e
 # HOST: 74
 # HOST-KEYWORD: 26
-# HOST-SUFFIX: 35978
+# HOST-SUFFIX: 35979
 # USER-AGENT: 8
-# TOTAL: 36086
+# TOTAL: 36087
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST,adobeereg.com,Proxy
@@ -26772,6 +26772,7 @@ HOST-SUFFIX,qvodzy.org,Proxy
 HOST-SUFFIX,qw56.cc,Proxy
 HOST-SUFFIX,qwant.com,Proxy
 HOST-SUFFIX,qwe328.com,Proxy
+HOST-SUFFIX,qwen.com,Proxy
 HOST-SUFFIX,qx.net,Proxy
 HOST-SUFFIX,qxbbs.org,Proxy
 HOST-SUFFIX,qxcc.cc,Proxy
