@@ -1,13 +1,13 @@
 # NAME: Direct
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-14 03:19:26
-# SOURCE: appshubcc/bett-rules@1d0ea4e
+# UPDATED: 2026-12-16 23:06:35
+# SOURCE: appshubcc/bett-rules@c899a24
 # HOST: 88
 # HOST-KEYWORD: 36
-# HOST-SUFFIX: 8243
+# HOST-SUFFIX: 8245
 # USER-AGENT: 1
-# TOTAL: 8368
+# TOTAL: 8370
 HOST,ai.zhaomi.cn,Direct
 HOST,ain.bgm.tv,Direct
 HOST,alt1-mtalk.google.com,Direct
@@ -531,7 +531,6 @@ HOST-SUFFIX,8gcdp.cn,Direct
 HOST-SUFFIX,8m2.net,Direct
 HOST-SUFFIX,8n82b.cn,Direct
 HOST-SUFFIX,8uri.cn,Direct
-HOST-SUFFIX,900.la,Direct
 HOST-SUFFIX,900cha.com,Direct
 HOST-SUFFIX,91.com,Direct
 HOST-SUFFIX,917.com,Direct
@@ -895,6 +894,7 @@ HOST-SUFFIX,appjiagu.com,Direct
 HOST-SUFFIX,applogcdn.com,Direct
 HOST-SUFFIX,applysquare.com,Direct
 HOST-SUFFIX,applysquare.net,Direct
+HOST-SUFFIX,appmiaoda.com,Direct
 HOST-SUFFIX,appracle.com,Direct
 HOST-SUFFIX,appsimg.com,Direct
 HOST-SUFFIX,appvipshop.com,Direct
@@ -5137,6 +5137,7 @@ HOST-SUFFIX,mnc011.mcc460.pub.3gppnetwork.org,Direct
 HOST-SUFFIX,mnc015.mcc460.pub.3gppnetwork.org,Direct
 HOST-SUFFIX,mndqlib.net,Direct
 HOST-SUFFIX,mnw.cn,Direct
+HOST-SUFFIX,moark.com,Direct
 HOST-SUFFIX,mob.com,Direct
 HOST-SUFFIX,mobmore.com,Direct
 HOST-SUFFIX,mobsdks.com,Direct
@@ -6470,6 +6471,7 @@ HOST-SUFFIX,t1y5.com,Direct
 HOST-SUFFIX,t3go.cn,Direct
 HOST-SUFFIX,t8tms.com,Direct
 HOST-SUFFIX,t9tms.com,Direct
+HOST-SUFFIX,tabbit.com,Direct
 HOST-SUFFIX,tacool.com,Direct
 HOST-SUFFIX,tadu.com,Direct
 HOST-SUFFIX,tai3.cn,Direct

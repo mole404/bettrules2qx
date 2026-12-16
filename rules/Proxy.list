@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-14 03:19:26
-# SOURCE: appshubcc/bett-rules@1d0ea4e
+# UPDATED: 2026-12-16 23:06:35
+# SOURCE: appshubcc/bett-rules@c899a24
 # HOST: 74
 # HOST-KEYWORD: 26
-# HOST-SUFFIX: 35979
+# HOST-SUFFIX: 35983
 # USER-AGENT: 8
-# TOTAL: 36087
+# TOTAL: 36091
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST,adobeereg.com,Proxy
@@ -6048,6 +6048,7 @@ HOST-SUFFIX,alexa.com,Proxy
 HOST-SUFFIX,alexanderstreet.com,Proxy
 HOST-SUFFIX,alexlur.org,Proxy
 HOST-SUFFIX,alfa.me,Proxy
+HOST-SUFFIX,alfabank.sale,Proxy
 HOST-SUFFIX,alfera.com.hk,Proxy
 HOST-SUFFIX,alforattv.net,Proxy
 HOST-SUFFIX,alfredapp.com,Proxy
@@ -30388,6 +30389,7 @@ HOST-SUFFIX,timesnownews.com,Proxy
 HOST-SUFFIX,timestalks.com,Proxy
 HOST-SUFFIX,timeweb.cloud,Proxy
 HOST-SUFFIX,timeweb.com,Proxy
+HOST-SUFFIX,timeweb.org,Proxy
 HOST-SUFFIX,timeweb.tech,Proxy
 HOST-SUFFIX,timi1.me,Proxy
 HOST-SUFFIX,timi1.tv,Proxy
@@ -31065,6 +31067,7 @@ HOST-SUFFIX,twavi.com,Proxy
 HOST-SUFFIX,twavking.com,Proxy
 HOST-SUFFIX,twbbs.org,Proxy
 HOST-SUFFIX,twblogger.com,Proxy
+HOST-SUFFIX,twc1.net,Proxy
 HOST-SUFFIX,twcomix.com,Proxy
 HOST-SUFFIX,twdvd.com,Proxy
 HOST-SUFFIX,tweakadmin.com,Proxy
@@ -35348,6 +35351,7 @@ HOST-SUFFIX,youtrannytube.com,Proxy
 HOST-SUFFIX,youtu555.cc,Proxy
 HOST-SUFFIX,youtu555.net,Proxy
 HOST-SUFFIX,youtube,Proxy
+HOST-SUFFIX,youtube-3rd-party.com,Proxy
 HOST-SUFFIX,youtube-nocookie.com,Proxy
 HOST-SUFFIX,youtube.co,Proxy
 HOST-SUFFIX,youtube.com,Proxy

@@ -1,11 +1,11 @@
 # NAME: AI
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-13 03:54:06
-# SOURCE: appshubcc/bett-rules@86826ef
+# UPDATED: 2026-12-16 23:06:35
+# SOURCE: appshubcc/bett-rules@c899a24
 # HOST: 45
-# HOST-SUFFIX: 192
-# TOTAL: 237
+# HOST-SUFFIX: 196
+# TOTAL: 241
 HOST,ai.google.dev,AI
 HOST,aicode.clients.google.com,AI
 HOST,aicode.clients6.google.com,AI
@@ -138,6 +138,7 @@ HOST-SUFFIX,envato.com,AI
 HOST-SUFFIX,envatousercontent.com,AI
 HOST-SUFFIX,flow.google,AI
 HOST-SUFFIX,flow.google.com,AI
+HOST-SUFFIX,g.ai,AI
 HOST-SUFFIX,gateway.ai.cloudflare.com,AI
 HOST-SUFFIX,geller-pa.googleapis.com,AI
 HOST-SUFFIX,gemini.google,AI
@@ -204,6 +205,7 @@ HOST-SUFFIX,opal.google.com,AI
 HOST-SUFFIX,openai.com,AI
 HOST-SUFFIX,openai.com.cdn.cloudflare.net,AI
 HOST-SUFFIX,openai.org,AI
+HOST-SUFFIX,openaifoundation.org,AI
 HOST-SUFFIX,openaimerge.com,AI
 HOST-SUFFIX,openart.ai,AI
 HOST-SUFFIX,openclaw.ai,AI
@@ -229,6 +231,7 @@ HOST-SUFFIX,sora.com,AI
 HOST-SUFFIX,spicywriter.com,AI
 HOST-SUFFIX,stitch.withgoogle.com,AI
 HOST-SUFFIX,syntx.ai,AI
+HOST-SUFFIX,tabbit.ai,AI
 HOST-SUFFIX,talkai.info,AI
 HOST-SUFFIX,tapnow.ai,AI
 HOST-SUFFIX,themeforest.net,AI
@@ -236,6 +239,7 @@ HOST-SUFFIX,trae.ai,AI
 HOST-SUFFIX,tripo3d.ai,AI
 HOST-SUFFIX,turn.livekit.cloud,AI
 HOST-SUFFIX,typesafe.ai,AI
+HOST-SUFFIX,undetectable.ai,AI
 HOST-SUFFIX,vibes.ai,AI
 HOST-SUFFIX,windsurf.build,AI
 HOST-SUFFIX,windsurf.com,AI

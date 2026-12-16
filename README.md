@@ -39,8 +39,8 @@ SUMMARY.md                 各分类条数，每次生成时更新
 
 ## 已知差异
 
-- **部分类型无法转换**：`DOMAIN-REGEX`（上游 geosite）和 `PROCESS-NAME`（第三方列表里的进程名，如 `tv.danmaku.bili`）在 Quantumult X 里都没有对应规则类型，会被丢弃并计入生成日志。当前丢弃数量：`Proxy` 151 条正则、`GlobalMedia` 25 条进程名、`Direct` 3 条、`Google` 2 条、`AI` 1 条，其余分类为 0。
-- **`GlobalMedia` 的上游是第三方仓库**：它不是从 bett-rules 转换来的，而是直接转换 LM-Firefly/Rules 的同名列表（1928 条，含 304 条 IPv4 与 200 条 IPv6 网段）。该上游未声明开源许可证，这里按原样引用并注明出处。
+- **部分类型无法转换**：`DOMAIN-REGEX`（上游 geosite）和 `PROCESS-NAME`（第三方列表里的进程名，如 `tv.danmaku.bili`）在 Quantumult X 里都没有对应规则类型，会被丢弃并计入生成日志。当前丢弃数量：`Proxy` 151 条正则、`GlobalMedia` 32 条（25 条进程名 + 7 条正则）、`Direct` 3 条、`Google` 2 条、`AI` 1 条，其余分类为 0。
+- **`GlobalMedia` 的上游是第三方仓库**：它不是从 bett-rules 转换来的，而是直接转换 LM-Firefly/Rules 的同名列表（2061 条，含 304 条 IPv4 与 200 条 IPv6 网段）。该上游未声明开源许可证，这里按原样引用并注明出处。
 - **IP 规则会触发 DNS**：Quantumult X 没有 `no-resolve` 参数，IP 类规则遇到域名请求时会先做一次本地 DNS 查询。这是客户端限制，不是转换问题。
 - **条数比原上游的同类规则集多**：`geolocation-!cn`、`geolocation-cn` 是覆盖面很广的集合，换成它们会让个别文件明显变大——`Proxy` 36,169 条、`Direct` 5,711 条，而按服务名整理的分类通常在几十到两千条之间。规则匹配是按类型和顺序走的，条数本身不是主要开销，但如果你只想覆盖特定站点，可以只引用需要的分类。
 - **`Proxy` 里不放 IP 规则**：构建时如果出现 `IP-CIDR` / `IP6-CIDR` 会直接失败，IP 类规则统一由 `cn_ip` 承担，避免同一台机器上有两套国内 IP 判断互相抢匹配。

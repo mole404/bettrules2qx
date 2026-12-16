@@ -1,15 +1,15 @@
 # NAME: GlobalMedia
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-11-29 14:33:40
-# SOURCE: LM-Firefly/Rules@cf4a1ae
-# HOST: 55
+# UPDATED: 2026-12-16 23:06:35
+# SOURCE: LM-Firefly/Rules@be55371
+# HOST: 57
 # HOST-KEYWORD: 16
-# HOST-SUFFIX: 1330
+# HOST-SUFFIX: 1461
 # IP-CIDR: 304
 # IP6-CIDR: 200
 # USER-AGENT: 23
-# TOTAL: 1928
+# TOTAL: 2061
 HOST,7d1732c7c34624df5f1270e29cf8d1ea78695fd5.cws.conviva.com,GlobalMedia
 HOST,aod-dash-uk-live.akamaized.net,GlobalMedia
 HOST,aod-hls-uk-live.akamaized.net,GlobalMedia
@@ -17,6 +17,7 @@ HOST,as-dash-uk-live.akamaized.net,GlobalMedia
 HOST,as-hls-uk-live.akamaized.net,GlobalMedia
 HOST,bahamut.akamaized.net,GlobalMedia
 HOST,bcbolt446c5271-a.akamaihd.net,GlobalMedia
+HOST,cdn-spotify-experiments.conductrics.com,GlobalMedia
 HOST,clientstream.launchdarkly.com,GlobalMedia
 HOST,cwtv-amd-akamai.akamaized.net,GlobalMedia
 HOST,d151l6v8er5bdm.cloudfront.net,GlobalMedia
@@ -53,6 +54,7 @@ HOST,rthktv32-live.akamaized.net,GlobalMedia
 HOST,sky.com,GlobalMedia
 HOST,sky.com.ssl.d1.sc.omtrdc.net,GlobalMedia
 HOST,sonyliveevents-nonssai.akamaized.net,GlobalMedia
+HOST,spotify.map.fastlylb.net,GlobalMedia
 HOST,trae-api-sg.mchost.guru,GlobalMedia
 HOST,vod-dash-uk-live.akamaized.net,GlobalMedia
 HOST,vod-dash-uk-live.bbcfmt.hs.llnwd.net,GlobalMedia
@@ -66,6 +68,7 @@ HOST,vod-thumb-ww-live.akamaized.net,GlobalMedia
 HOST,vod-thumb-ww-live.bbcfmt.s.llnwi.net,GlobalMedia
 HOST,vs-cmaf-push-uk-live.akamaized.net,GlobalMedia
 HOST-SUFFIX,112263.com,GlobalMedia
+HOST-SUFFIX,20thcenturystudios.com,GlobalMedia
 HOST-SUFFIX,20thcenturystudios.com.au,GlobalMedia
 HOST-SUFFIX,20thcenturystudios.com.br,GlobalMedia
 HOST-SUFFIX,20thcenturystudios.jp,GlobalMedia
@@ -81,6 +84,7 @@ HOST-SUFFIX,abema-tv.com,GlobalMedia
 HOST-SUFFIX,abema.io,GlobalMedia
 HOST-SUFFIX,abema.tv,GlobalMedia
 HOST-SUFFIX,abematv.akamaized.net,GlobalMedia
+HOST-SUFFIX,abematv.co.jp,GlobalMedia
 HOST-SUFFIX,acgvideo.com,GlobalMedia
 HOST-SUFFIX,adobedtm.com,GlobalMedia
 HOST-SUFFIX,adventuresbydisney.com,GlobalMedia
@@ -146,11 +150,14 @@ HOST-SUFFIX,babyzone.com,GlobalMedia
 HOST-SUFFIX,bahamut.com.tw,GlobalMedia
 HOST-SUFFIX,bam.nr-data.net,GlobalMedia
 HOST-SUFFIX,bamgrid.com,GlobalMedia
+HOST-SUFFIX,bamtech.net,GlobalMedia
 HOST-SUFFIX,bbc,GlobalMedia
+HOST-SUFFIX,bbc-reporting-api.app,GlobalMedia
 HOST-SUFFIX,bbc.co,GlobalMedia
 HOST-SUFFIX,bbc.co.uk,GlobalMedia
 HOST-SUFFIX,bbc.com,GlobalMedia
 HOST-SUFFIX,bbc.in,GlobalMedia
+HOST-SUFFIX,bbc.mp-pxcdn.com,GlobalMedia
 HOST-SUFFIX,bbc.net.uk,GlobalMedia
 HOST-SUFFIX,bbcchinese.com,GlobalMedia
 HOST-SUFFIX,bbcfmt.hs.llnwd.net,GlobalMedia
@@ -163,6 +170,7 @@ HOST-SUFFIX,bbcverticals.com,GlobalMedia
 HOST-SUFFIX,bbg.gov,GlobalMedia
 HOST-SUFFIX,bcbolthboa-a.akamaihd.net,GlobalMedia
 HOST-SUFFIX,beautyandthebeastmusical.co.uk,GlobalMedia
+HOST-SUFFIX,beforeigners.com,GlobalMedia
 HOST-SUFFIX,bentobox.tv,GlobalMedia
 HOST-SUFFIX,bidi.net.uk,GlobalMedia
 HOST-SUFFIX,bigbigchannel.com.hk,GlobalMedia
@@ -174,8 +182,10 @@ HOST-SUFFIX,bowenpress.com,GlobalMedia
 HOST-SUFFIX,boxun.com,GlobalMedia
 HOST-SUFFIX,bravotv.com,GlobalMedia
 HOST-SUFFIX,braze.com,GlobalMedia
+HOST-SUFFIX,brightline.tv,GlobalMedia
 HOST-SUFFIX,bucketeer.jp,GlobalMedia
 HOST-SUFFIX,byspotify.com,GlobalMedia
+HOST-SUFFIX,bytedapm.com,GlobalMedia
 HOST-SUFFIX,byteintlapi.com,GlobalMedia
 HOST-SUFFIX,byteoversea.com,GlobalMedia
 HOST-SUFFIX,c4assets.com,GlobalMedia
@@ -227,6 +237,9 @@ HOST-SUFFIX,cnn.it,GlobalMedia
 HOST-SUFFIX,cnnarabic.com,GlobalMedia
 HOST-SUFFIX,cnnlabs.com,GlobalMedia
 HOST-SUFFIX,cnnmoney.ch,GlobalMedia
+HOST-SUFFIX,cnnmoney.com,GlobalMedia
+HOST-SUFFIX,cnnmoneystream.com,GlobalMedia
+HOST-SUFFIX,cnnpolitics.com,GlobalMedia
 HOST-SUFFIX,cobeuz.fr,GlobalMedia
 HOST-SUFFIX,cobuz.fr,GlobalMedia
 HOST-SUFFIX,cobuzz.fr,GlobalMedia
@@ -265,6 +278,9 @@ HOST-SUFFIX,daumpotplayer.com,GlobalMedia
 HOST-SUFFIX,dazn-api.com,GlobalMedia
 HOST-SUFFIX,dazn.com,GlobalMedia
 HOST-SUFFIX,dazndn.com,GlobalMedia
+HOST-SUFFIX,daznfeeds.com,GlobalMedia
+HOST-SUFFIX,daznplayer.com,GlobalMedia
+HOST-SUFFIX,daznservices.com,GlobalMedia
 HOST-SUFFIX,dc2-vodhls-perform.secure.footprint.net,GlobalMedia
 HOST-SUFFIX,dc8xl0ndzn2cb.cloudfront.net,GlobalMedia
 HOST-SUFFIX,dca-ll-livedazn-dznlivejp.s.llnwi.net,GlobalMedia
@@ -274,10 +290,12 @@ HOST-SUFFIX,dcblivedazn.akamaized.net,GlobalMedia
 HOST-SUFFIX,deezer.com,GlobalMedia
 HOST-SUFFIX,dengeamerika.com,GlobalMedia
 HOST-SUFFIX,dengiamerika.com,GlobalMedia
+HOST-SUFFIX,detpress.com,GlobalMedia
 HOST-SUFFIX,dfp6rglgjqszk.cloudfront.net,GlobalMedia
 HOST-SUFFIX,dilcdn.com,GlobalMedia
 HOST-SUFFIX,directv.com,GlobalMedia
 HOST-SUFFIX,disco-api.com,GlobalMedia
+HOST-SUFFIX,discomax.com,GlobalMedia
 HOST-SUFFIX,discovery.com,GlobalMedia
 HOST-SUFFIX,discoveryplus.co.uk,GlobalMedia
 HOST-SUFFIX,discoveryplus.com,GlobalMedia
@@ -328,7 +346,9 @@ HOST-SUFFIX,disney.ro,GlobalMedia
 HOST-SUFFIX,disney.ru,GlobalMedia
 HOST-SUFFIX,disney.se,GlobalMedia
 HOST-SUFFIX,disney.sg,GlobalMedia
+HOST-SUFFIX,disneyaccount.com,GlobalMedia
 HOST-SUFFIX,disneyadsales.com,GlobalMedia
+HOST-SUFFIX,disneyanimation.com,GlobalMedia
 HOST-SUFFIX,disneyarena.com,GlobalMedia
 HOST-SUFFIX,disneyaulani.com,GlobalMedia
 HOST-SUFFIX,disneybaby.com,GlobalMedia
@@ -386,6 +406,7 @@ HOST-SUFFIX,dmxleo.com,GlobalMedia
 HOST-SUFFIX,dnitv.com,GlobalMedia
 HOST-SUFFIX,dogatch.jp,GlobalMedia
 HOST-SUFFIX,dokusho-ojikan.jp,GlobalMedia
+HOST-SUFFIX,dreamworks.com,GlobalMedia
 HOST-SUFFIX,ds-linear-abematv.akamaized.net,GlobalMedia
 HOST-SUFFIX,ds-vod-abematv.akamaized.net,GlobalMedia
 HOST-SUFFIX,dssedge.com,GlobalMedia
@@ -400,6 +421,7 @@ HOST-SUFFIX,edge.api.brightcove.com,GlobalMedia
 HOST-SUFFIX,edgedatg.com,GlobalMedia
 HOST-SUFFIX,ehgt.org,GlobalMedia
 HOST-SUFFIX,ehwiki.org,GlobalMedia
+HOST-SUFFIX,elpionero.es,GlobalMedia
 HOST-SUFFIX,eluniverso.com,GlobalMedia
 HOST-SUFFIX,encoretvb.com,GlobalMedia
 HOST-SUFFIX,eonline.com,GlobalMedia
@@ -421,6 +443,7 @@ HOST-SUFFIX,fetnet.net,GlobalMedia
 HOST-SUFFIX,findyourlimits.com,GlobalMedia
 HOST-SUFFIX,fls-na.amazon.com,GlobalMedia
 HOST-SUFFIX,flxvpn.net,GlobalMedia
+HOST-SUFFIX,focusfeatures.com,GlobalMedia
 HOST-SUFFIX,forthethrone.com,GlobalMedia
 HOST-SUFFIX,fox,GlobalMedia
 HOST-SUFFIX,fox-corporation.com,GlobalMedia
@@ -597,6 +620,7 @@ HOST-SUFFIX,foxtvdvd.com,GlobalMedia
 HOST-SUFFIX,foxuv.com,GlobalMedia
 HOST-SUFFIX,foxweatherwatch.com,GlobalMedia
 HOST-SUFFIX,freedomplatform.tv,GlobalMedia
+HOST-SUFFIX,freeform.com,GlobalMedia
 HOST-SUFFIX,freehulu.com,GlobalMedia
 HOST-SUFFIX,friday.tw,GlobalMedia
 HOST-SUFFIX,fse.tv,GlobalMedia
@@ -622,16 +646,34 @@ HOST-SUFFIX,gooddaychicago.com,GlobalMedia
 HOST-SUFFIX,googlevideo.com,GlobalMedia
 HOST-SUFFIX,gorin.jp,GlobalMedia
 HOST-SUFFIX,gvt2.com,GlobalMedia
+HOST-SUFFIX,h264.io,GlobalMedia
 HOST-SUFFIX,hamivideo.hinet.net,GlobalMedia
 HOST-SUFFIX,happyon.jp,GlobalMedia
 HOST-SUFFIX,hath.network,GlobalMedia
 HOST-SUFFIX,hayabusa.dev,GlobalMedia
 HOST-SUFFIX,hayabusa.io,GlobalMedia
 HOST-SUFFIX,hayabusa.media,GlobalMedia
+HOST-SUFFIX,hayu.com,GlobalMedia
+HOST-SUFFIX,hbo,GlobalMedia
+HOST-SUFFIX,hbo-europe.com,GlobalMedia
+HOST-SUFFIX,hbo.ba,GlobalMedia
+HOST-SUFFIX,hbo.bg,GlobalMedia
 HOST-SUFFIX,hbo.com,GlobalMedia
 HOST-SUFFIX,hbo.com.c.footprint.net,GlobalMedia
 HOST-SUFFIX,hbo.com.edgesuite.net,GlobalMedia
+HOST-SUFFIX,hbo.cz,GlobalMedia
+HOST-SUFFIX,hbo.eu,GlobalMedia
+HOST-SUFFIX,hbo.hr,GlobalMedia
+HOST-SUFFIX,hbo.hu,GlobalMedia
 HOST-SUFFIX,hbo.map.fastly.net,GlobalMedia
+HOST-SUFFIX,hbo.me,GlobalMedia
+HOST-SUFFIX,hbo.mk,GlobalMedia
+HOST-SUFFIX,hbo.pl,GlobalMedia
+HOST-SUFFIX,hbo.ro,GlobalMedia
+HOST-SUFFIX,hbo.rs,GlobalMedia
+HOST-SUFFIX,hbo.sk,GlobalMedia
+HOST-SUFFIX,hboaccess.com,GlobalMedia
+HOST-SUFFIX,hboarchives.com,GlobalMedia
 HOST-SUFFIX,hboasia.com,GlobalMedia
 HOST-SUFFIX,hboasia1-i.akamaihd.net,GlobalMedia
 HOST-SUFFIX,hboasia2-i.akamaihd.net,GlobalMedia
@@ -639,10 +681,15 @@ HOST-SUFFIX,hboasia3-i.akamaihd.net,GlobalMedia
 HOST-SUFFIX,hboasia4-i.akamaihd.net,GlobalMedia
 HOST-SUFFIX,hboasia5-i.akamaihd.net,GlobalMedia
 HOST-SUFFIX,hboasialive.akamaized.net,GlobalMedia
+HOST-SUFFIX,hboenterprises.com,GlobalMedia
+HOST-SUFFIX,hboespana.com,GlobalMedia
 HOST-SUFFIX,hbogeo.cust.footprint.net,GlobalMedia
 HOST-SUFFIX,hbogo.co.th,GlobalMedia
 HOST-SUFFIX,hbogo.com,GlobalMedia
+HOST-SUFFIX,hbogo.cz,GlobalMedia
 HOST-SUFFIX,hbogo.eu,GlobalMedia
+HOST-SUFFIX,hbogo.hu,GlobalMedia
+HOST-SUFFIX,hbogo.sk,GlobalMedia
 HOST-SUFFIX,hbogoasia.com,GlobalMedia
 HOST-SUFFIX,hbogoasia.hk,GlobalMedia
 HOST-SUFFIX,hbogoasia.id,GlobalMedia
@@ -650,23 +697,41 @@ HOST-SUFFIX,hbogoasia.ph,GlobalMedia
 HOST-SUFFIX,hbogoasia.sg,GlobalMedia
 HOST-SUFFIX,hbogoasia.tw,GlobalMedia
 HOST-SUFFIX,hbogoprod-vod.akamaized.net,GlobalMedia
+HOST-SUFFIX,hboinflight.com,GlobalMedia
+HOST-SUFFIX,hbolacontent.net,GlobalMedia
+HOST-SUFFIX,hbolaunchpad.com,GlobalMedia
 HOST-SUFFIX,hbolb.onwardsmg.com,GlobalMedia
+HOST-SUFFIX,hbomailman.com,GlobalMedia
 HOST-SUFFIX,hbomax.com,GlobalMedia
+HOST-SUFFIX,hbomax.eu,GlobalMedia
 HOST-SUFFIX,hbomaxcdn.com,GlobalMedia
 HOST-SUFFIX,hbomaxdash.s.llnwi.net,GlobalMedia
+HOST-SUFFIX,hbomediarelations.com,GlobalMedia
+HOST-SUFFIX,hbonordic.com,GlobalMedia
+HOST-SUFFIX,hbonordic.tv,GlobalMedia
 HOST-SUFFIX,hbonow.com,GlobalMedia
+HOST-SUFFIX,hboportugal.com,GlobalMedia
+HOST-SUFFIX,hboprod.com,GlobalMedia
+HOST-SUFFIX,hbospain.com,GlobalMedia
+HOST-SUFFIX,hbotvsales.com,GlobalMedia
 HOST-SUFFIX,hbounify-prod.evergent.com,GlobalMedia
 HOST-SUFFIX,heads4-ak-spotify-com.akamaized.net,GlobalMedia
 HOST-SUFFIX,hentaiverse.org,GlobalMedia
 HOST-SUFFIX,hjholdings.jp,GlobalMedia
+HOST-SUFFIX,hkopentv.com,GlobalMedia
 HOST-SUFFIX,hls-amt.itunes.apple.com,GlobalMedia
 HOST-SUFFIX,hls.itunes.apple.com,GlobalMedia
+HOST-SUFFIX,homebox.com,GlobalMedia
+HOST-SUFFIX,homeboxoffice.com,GlobalMedia
+HOST-SUFFIX,hongkongdisneyland.com,GlobalMedia
 HOST-SUFFIX,hooloo.tv,GlobalMedia
 HOST-SUFFIX,hoolu.com,GlobalMedia
 HOST-SUFFIX,hoolu.tv,GlobalMedia
 HOST-SUFFIX,hotstar-cdn.net,GlobalMedia
+HOST-SUFFIX,hotstar-labs.com,GlobalMedia
 HOST-SUFFIX,hotstar.com,GlobalMedia
 HOST-SUFFIX,hotstarext.com,GlobalMedia
+HOST-SUFFIX,hoy.tv,GlobalMedia
 HOST-SUFFIX,hsprepack.akamaized.net,GlobalMedia
 HOST-SUFFIX,hu1u.com,GlobalMedia
 HOST-SUFFIX,huffingtonpost.ca,GlobalMedia
@@ -734,6 +799,7 @@ HOST-SUFFIX,ibytedtos.com,GlobalMedia
 HOST-SUFFIX,ibyteimg.com,GlobalMedia
 HOST-SUFFIX,iflix-images.akamaized.net,GlobalMedia
 HOST-SUFFIX,iflix.com,GlobalMedia
+HOST-SUFFIX,illumination.com,GlobalMedia
 HOST-SUFFIX,imkan.tv,GlobalMedia
 HOST-SUFFIX,imovie.eu,GlobalMedia
 HOST-SUFFIX,imoviegallery.com,GlobalMedia
@@ -786,6 +852,7 @@ HOST-SUFFIX,kktv.me,GlobalMedia
 HOST-SUFFIX,kmplayer.com,GlobalMedia
 HOST-SUFFIX,kobuz.fr,GlobalMedia
 HOST-SUFFIX,ktvu.com,GlobalMedia
+HOST-SUFFIX,lifeatspotify.com,GlobalMedia
 HOST-SUFFIX,line-cdn.net,GlobalMedia
 HOST-SUFFIX,line-scdn.net,GlobalMedia
 HOST-SUFFIX,linear-abematv.akamaized.net,GlobalMedia
@@ -796,6 +863,7 @@ HOST-SUFFIX,livestream.com,GlobalMedia
 HOST-SUFFIX,llnwd.net,GlobalMedia
 HOST-SUFFIX,logx.optimizely.com,GlobalMedia
 HOST-SUFFIX,londonreal.tv,GlobalMedia
+HOST-SUFFIX,lucasfilm.com,GlobalMedia
 HOST-SUFFIX,m-content-viki.s.llnwi.net,GlobalMedia
 HOST-SUFFIX,manifest.prod.boltdns.net,GlobalMedia
 HOST-SUFFIX,marscode.com,GlobalMedia
@@ -871,10 +939,16 @@ HOST-SUFFIX,nbc-sports.go-vip.net,GlobalMedia
 HOST-SUFFIX,nbc.co,GlobalMedia
 HOST-SUFFIX,nbc.com,GlobalMedia
 HOST-SUFFIX,nbcnews.com,GlobalMedia
+HOST-SUFFIX,nbcolympics.com,GlobalMedia
 HOST-SUFFIX,nbcsports.com,GlobalMedia
 HOST-SUFFIX,nbcsports.h-cdn.com,GlobalMedia
 HOST-SUFFIX,nbcudigitaladops.com,GlobalMedia
+HOST-SUFFIX,nbcumv.com,GlobalMedia
 HOST-SUFFIX,nbcuni.com,GlobalMedia
+HOST-SUFFIX,nbcunicareers.com,GlobalMedia
+HOST-SUFFIX,nbcuniversal.com,GlobalMedia
+HOST-SUFFIX,nbcuniversalprivacy.com,GlobalMedia
+HOST-SUFFIX,neigbuy.com,GlobalMedia
 HOST-SUFFIX,netflix.ca,GlobalMedia
 HOST-SUFFIX,netflix.com,GlobalMedia
 HOST-SUFFIX,netflix.com.au,GlobalMedia
@@ -907,14 +981,20 @@ HOST-SUFFIX,nflxsearch.net,GlobalMedia
 HOST-SUFFIX,nflxso.net,GlobalMedia
 HOST-SUFFIX,nflxvideo.net,GlobalMedia
 HOST-SUFFIX,ngeo.com,GlobalMedia
+HOST-SUFFIX,nico,GlobalMedia
+HOST-SUFFIX,nico.ms,GlobalMedia
+HOST-SUFFIX,nicochannel.jp,GlobalMedia
 HOST-SUFFIX,nicodic.jp,GlobalMedia
 HOST-SUFFIX,nicomanga.jp,GlobalMedia
 HOST-SUFFIX,niconico.com,GlobalMedia
 HOST-SUFFIX,nicoseiga.jp,GlobalMedia
 HOST-SUFFIX,nicovideo.jp,GlobalMedia
+HOST-SUFFIX,nikkei-cnbc.co.jp,GlobalMedia
 HOST-SUFFIX,nikkei.co.jp,GlobalMedia
 HOST-SUFFIX,nikkei.com,GlobalMedia
 HOST-SUFFIX,nikkei.jp,GlobalMedia
+HOST-SUFFIX,nikkei4946.com,GlobalMedia
+HOST-SUFFIX,nikkeibp.co.jp,GlobalMedia
 HOST-SUFFIX,nimg.jp,GlobalMedia
 HOST-SUFFIX,nomadlandmovie.ch,GlobalMedia
 HOST-SUFFIX,now-ashare.com,GlobalMedia
@@ -937,6 +1017,7 @@ HOST-SUFFIX,nytimg.com,GlobalMedia
 HOST-SUFFIX,nytlog.com,GlobalMedia
 HOST-SUFFIX,nytstyle.com,GlobalMedia
 HOST-SUFFIX,ocnttv.com,GlobalMedia
+HOST-SUFFIX,ofiii.com,GlobalMedia
 HOST-SUFFIX,onboarding.indazn.com,GlobalMedia
 HOST-SUFFIX,originalhulu.com,GlobalMedia
 HOST-SUFFIX,orlandohurricane.com,GlobalMedia
@@ -956,6 +1037,7 @@ HOST-SUFFIX,peacocktv.com,GlobalMedia
 HOST-SUFFIX,persagg.com,GlobalMedia
 HOST-SUFFIX,phncdn.com,GlobalMedia
 HOST-SUFFIX,phprcdn.com,GlobalMedia
+HOST-SUFFIX,pixar.com,GlobalMedia
 HOST-SUFFIX,play-edge.itunes.apple.com,GlobalMedia
 HOST-SUFFIX,players.brightcove.net,GlobalMedia
 HOST-SUFFIX,playmation.com,GlobalMedia
@@ -966,6 +1048,7 @@ HOST-SUFFIX,porhub.com,GlobalMedia
 HOST-SUFFIX,porngub.com,GlobalMedia
 HOST-SUFFIX,pornhub-deutsch.net,GlobalMedia
 HOST-SUFFIX,pornhub.com,GlobalMedia
+HOST-SUFFIX,pornhub.org,GlobalMedia
 HOST-SUFFIX,pornhubapparel.com,GlobalMedia
 HOST-SUFFIX,pornhubpremium.com,GlobalMedia
 HOST-SUFFIX,potplayer.tv,GlobalMedia
@@ -1019,6 +1102,7 @@ HOST-SUFFIX,realamericanstories.org,GlobalMedia
 HOST-SUFFIX,realamericanstories.tv,GlobalMedia
 HOST-SUFFIX,realmilwaukeenow.com,GlobalMedia
 HOST-SUFFIX,recode.net,GlobalMedia
+HOST-SUFFIX,redbyhbo.com,GlobalMedia
 HOST-SUFFIX,registerhulu.com,GlobalMedia
 HOST-SUFFIX,rprimelab.com,GlobalMedia
 HOST-SUFFIX,rthk.hk,GlobalMedia
@@ -1030,8 +1114,10 @@ HOST-SUFFIX,sbnation.com,GlobalMedia
 HOST-SUFFIX,scc.ott.hinet.net,GlobalMedia
 HOST-SUFFIX,scdn.co,GlobalMedia
 HOST-SUFFIX,screens-lab.jp,GlobalMedia
+HOST-SUFFIX,searchlightpictures.com,GlobalMedia
 HOST-SUFFIX,sentry.io,GlobalMedia
 HOST-SUFFIX,sgpstatp.com,GlobalMedia
+HOST-SUFFIX,shanghaidisneyresort.com,GlobalMedia
 HOST-SUFFIX,shopdisney.com,GlobalMedia
 HOST-SUFFIX,shops-disney.com,GlobalMedia
 HOST-SUFFIX,shopspeedtv.com,GlobalMedia
@@ -1049,6 +1135,7 @@ HOST-SUFFIX,snssdk.com,GlobalMedia
 HOST-SUFFIX,soccermatchpass.com,GlobalMedia
 HOST-SUFFIX,socdm.com,GlobalMedia
 HOST-SUFFIX,sorcerersarena.com,GlobalMedia
+HOST-SUFFIX,soundcloud.cloud,GlobalMedia
 HOST-SUFFIX,soundcloud.com,GlobalMedia
 HOST-SUFFIX,spaindisney.com,GlobalMedia
 HOST-SUFFIX,speeddreamride.com,GlobalMedia
@@ -1061,14 +1148,18 @@ HOST-SUFFIX,spotify-everywhere.com,GlobalMedia
 HOST-SUFFIX,spotify.app.link,GlobalMedia
 HOST-SUFFIX,spotify.com,GlobalMedia
 HOST-SUFFIX,spotify.design,GlobalMedia
+HOST-SUFFIX,spotify.link,GlobalMedia
 HOST-SUFFIX,spotifycdn.com,GlobalMedia
 HOST-SUFFIX,spotifycdn.net,GlobalMedia
 HOST-SUFFIX,spotifycharts.com,GlobalMedia
 HOST-SUFFIX,spotifycodes.com,GlobalMedia
 HOST-SUFFIX,spotifyforbrands.com,GlobalMedia
+HOST-SUFFIX,spotifyforvendors.com,GlobalMedia
 HOST-SUFFIX,spotifyjobs.com,GlobalMedia
 HOST-SUFFIX,star-brasil.com,GlobalMedia
 HOST-SUFFIX,star-latam.com,GlobalMedia
+HOST-SUFFIX,starott.com,GlobalMedia
+HOST-SUFFIX,starplus.com,GlobalMedia
 HOST-SUFFIX,starwars.com,GlobalMedia
 HOST-SUFFIX,starwarsgalacticstarcruiser.com,GlobalMedia
 HOST-SUFFIX,starwarskids.com,GlobalMedia
@@ -1098,14 +1189,39 @@ HOST-SUFFIX,tidal-cms.s3.amazonaws.com,GlobalMedia
 HOST-SUFFIX,tidal.com,GlobalMedia
 HOST-SUFFIX,tidalhifi.com,GlobalMedia
 HOST-SUFFIX,tik-tokapi.com,GlobalMedia
+HOST-SUFFIX,tiktok-minis.com,GlobalMedia
+HOST-SUFFIX,tiktok-row.net,GlobalMedia
 HOST-SUFFIX,tiktok.com,GlobalMedia
+HOST-SUFFIX,tiktokcdn-eu.com,GlobalMedia
 HOST-SUFFIX,tiktokcdn-us.com,GlobalMedia
 HOST-SUFFIX,tiktokcdn.com,GlobalMedia
+HOST-SUFFIX,tiktokd.net,GlobalMedia
+HOST-SUFFIX,tiktokd.org,GlobalMedia
+HOST-SUFFIX,tiktokeu-cdn.com,GlobalMedia
+HOST-SUFFIX,tiktokglobalshopv.com,GlobalMedia
+HOST-SUFFIX,tiktokminis.us,GlobalMedia
+HOST-SUFFIX,tiktokrow-cdn.com,GlobalMedia
+HOST-SUFFIX,tiktokshop.com,GlobalMedia
+HOST-SUFFIX,tiktokstaticb.com,GlobalMedia
 HOST-SUFFIX,tiktokv.com,GlobalMedia
+HOST-SUFFIX,tiktokv.eu,GlobalMedia
 HOST-SUFFIX,tiktokv.us,GlobalMedia
+HOST-SUFFIX,tiktokvapp.com,GlobalMedia
+HOST-SUFFIX,tiktokw.eu,GlobalMedia
+HOST-SUFFIX,tiktokw.us,GlobalMedia
 HOST-SUFFIX,timestalks.com,GlobalMedia
+HOST-SUFFIX,tokyodisneyresort.jp,GlobalMedia
+HOST-SUFFIX,tospotify.com,GlobalMedia
 HOST-SUFFIX,trae.ai,GlobalMedia
+HOST-SUFFIX,ttcdn-us.com,GlobalMedia
+HOST-SUFFIX,ttlivecdn.com,GlobalMedia
+HOST-SUFFIX,ttoverseaus.net,GlobalMedia
 HOST-SUFFIX,ttwebview.com,GlobalMedia
+HOST-SUFFIX,ttwstatic.com,GlobalMedia
+HOST-SUFFIX,tubi.io,GlobalMedia
+HOST-SUFFIX,tubi.tv,GlobalMedia
+HOST-SUFFIX,tubi.video,GlobalMedia
+HOST-SUFFIX,tubitv.com,GlobalMedia
 HOST-SUFFIX,tv.apple.com,GlobalMedia
 HOST-SUFFIX,tvb.com,GlobalMedia
 HOST-SUFFIX,tvb.com.au,GlobalMedia
@@ -1120,7 +1236,20 @@ HOST-SUFFIX,tver.jp,GlobalMedia
 HOST-SUFFIX,tvmedia.net.au,GlobalMedia
 HOST-SUFFIX,twemoji.maxcdn.com,GlobalMedia
 HOST-SUFFIX,tynt.com,GlobalMedia
+HOST-SUFFIX,udxfpp.com,GlobalMedia
+HOST-SUFFIX,universalbeijingresort.com,GlobalMedia
+HOST-SUFFIX,universalhorrorunleashed.com,GlobalMedia
 HOST-SUFFIX,universalkids.com,GlobalMedia
+HOST-SUFFIX,universalkidsresort.com,GlobalMedia
+HOST-SUFFIX,universalorlando.com,GlobalMedia
+HOST-SUFFIX,universalpictures.co.uk,GlobalMedia
+HOST-SUFFIX,universalpictures.com,GlobalMedia
+HOST-SUFFIX,universalpicturesathome.com,GlobalMedia
+HOST-SUFFIX,universalpicturesinternational.com,GlobalMedia
+HOST-SUFFIX,universalproductsexperiences.com,GlobalMedia
+HOST-SUFFIX,universalstudioshollywood.com,GlobalMedia
+HOST-SUFFIX,universalukproject.co.uk,GlobalMedia
+HOST-SUFFIX,uphe.com,GlobalMedia
 HOST-SUFFIX,uplynk.com,GlobalMedia
 HOST-SUFFIX,upos-bstar-mirrorakam.akamaized.net,GlobalMedia
 HOST-SUFFIX,upos-bstar1-mirrorakam.akamaized.net,GlobalMedia
@@ -1128,6 +1257,7 @@ HOST-SUFFIX,upos-hz-mirrorakam.akamaized.net,GlobalMedia
 HOST-SUFFIX,urduvoa.com,GlobalMedia
 HOST-SUFFIX,us-west-2.amazonaws.com,GlobalMedia
 HOST-SUFFIX,usanetwork.com,GlobalMedia
+HOST-SUFFIX,usj.co.jp,GlobalMedia
 HOST-SUFFIX,vhx.tv,GlobalMedia
 HOST-SUFFIX,vhxqa1.com,GlobalMedia
 HOST-SUFFIX,vhxqa2.com,GlobalMedia
@@ -1197,6 +1327,7 @@ HOST-SUFFIX,voxfieldguide.com,GlobalMedia
 HOST-SUFFIX,voxmedia.com,GlobalMedia
 HOST-SUFFIX,voxops.net,GlobalMedia
 HOST-SUFFIX,vv.video.qq.com,GlobalMedia
+HOST-SUFFIX,waltdisneystudios.com,GlobalMedia
 HOST-SUFFIX,warnermediacdn.com,GlobalMedia
 HOST-SUFFIX,watchdisneyfe.com,GlobalMedia
 HOST-SUFFIX,watchespn.com,GlobalMedia
@@ -1219,6 +1350,7 @@ HOST-SUFFIX,yb.uncn.jp,GlobalMedia
 HOST-SUFFIX,youboranqs01.com,GlobalMedia
 HOST-SUFFIX,youtu.be,GlobalMedia
 HOST-SUFFIX,youtube,GlobalMedia
+HOST-SUFFIX,youtube-3rd-party.com,GlobalMedia
 HOST-SUFFIX,youtube-nocookie.com,GlobalMedia
 HOST-SUFFIX,youtube.ae,GlobalMedia
 HOST-SUFFIX,youtube.al,GlobalMedia
@@ -1385,6 +1517,7 @@ HOST-SUFFIX,youtubekids.com,GlobalMedia
 HOST-SUFFIX,youtubemobilesupport.com,GlobalMedia
 HOST-SUFFIX,yt.be,GlobalMedia
 HOST-SUFFIX,ytimg.com,GlobalMedia
+HOST-SUFFIX,z18r.com,GlobalMedia
 HOST-SUFFIX,z5.app,GlobalMedia
 HOST-SUFFIX,z5.com,GlobalMedia
 HOST-SUFFIX,zee5.com,GlobalMedia

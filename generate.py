@@ -73,6 +73,7 @@ LIST_TYPES = {
     "IP6-CIDR": "IP6-CIDR",
     "PROCESS-NAME": None,
     "URL-REGEX": None,
+    "DOMAIN-REGEX": None,
 }
 DOMAIN_TYPES = {"HOST", "HOST-SUFFIX", "HOST-WILDCARD", "HOST-KEYWORD"}
 MAX_SHRINK = 0.7  # refuse to publish a category that lost more than 30% of its rules

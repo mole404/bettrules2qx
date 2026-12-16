@@ -1,16 +1,16 @@
 # NAME: Apple
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-04 13:25:02
-# SOURCE: appshubcc/bett-rules@68bbf35
+# UPDATED: 2026-12-16 23:06:35
+# SOURCE: appshubcc/bett-rules@c899a24
 # HOST: 254
 # HOST-KEYWORD: 7
 # HOST-SUFFIX: 1564
 # HOST-WILDCARD: 15
-# IP-CIDR: 22
+# IP-CIDR: 34
 # IP6-CIDR: 8
 # USER-AGENT: 23
-# TOTAL: 1893
+# TOTAL: 1905
 HOST,a1.mzstatic.com,Apple
 HOST,a2.mzstatic.com,Apple
 HOST,a3.mzstatic.com,Apple
@@ -1882,7 +1882,19 @@ IP-CIDR,144.178.0.0/18,Apple
 IP-CIDR,144.178.0.0/19,Apple
 IP-CIDR,144.178.36.0/22,Apple
 IP-CIDR,144.178.48.0/20,Apple
+IP-CIDR,17.0.0.0/10,Apple
 IP-CIDR,17.0.0.0/8,Apple
+IP-CIDR,17.128.0.0/9,Apple
+IP-CIDR,17.64.0.0/13,Apple
+IP-CIDR,17.72.0.0/14,Apple
+IP-CIDR,17.76.0.0/17,Apple
+IP-CIDR,17.76.128.0/18,Apple
+IP-CIDR,17.76.192.0/19,Apple
+IP-CIDR,17.76.224.0/20,Apple
+IP-CIDR,17.77.0.0/16,Apple
+IP-CIDR,17.78.0.0/15,Apple
+IP-CIDR,17.80.0.0/12,Apple
+IP-CIDR,17.96.0.0/11,Apple
 IP-CIDR,192.12.74.0/24,Apple
 IP-CIDR,192.35.50.0/24,Apple
 IP-CIDR,192.42.249.0/24,Apple
