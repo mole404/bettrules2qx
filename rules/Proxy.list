@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-16 23:06:35
-# SOURCE: appshubcc/bett-rules@c899a24
+# UPDATED: 2026-12-17 19:07:24
+# SOURCE: appshubcc/bett-rules@97281eb
 # HOST: 74
 # HOST-KEYWORD: 26
-# HOST-SUFFIX: 35983
+# HOST-SUFFIX: 35984
 # USER-AGENT: 8
-# TOTAL: 36091
+# TOTAL: 36092
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST,adobeereg.com,Proxy
@@ -24811,6 +24811,7 @@ HOST-SUFFIX,open.com.hk,Proxy
 HOST-SUFFIX,open.firstory.me,Proxy
 HOST-SUFFIX,openai.com,Proxy
 HOST-SUFFIX,openai.org,Proxy
+HOST-SUFFIX,openaifoundation.org,Proxy
 HOST-SUFFIX,openaimerge.com,Proxy
 HOST-SUFFIX,openallweb.com,Proxy
 HOST-SUFFIX,openamt.com,Proxy
