@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-17 19:07:24
-# SOURCE: appshubcc/bett-rules@97281eb
-# HOST: 74
+# UPDATED: 2026-12-18 18:40:54
+# SOURCE: appshubcc/bett-rules@5e79eb1
+# HOST: 76
 # HOST-KEYWORD: 26
-# HOST-SUFFIX: 35984
+# HOST-SUFFIX: 36012
 # USER-AGENT: 8
-# TOTAL: 36092
+# TOTAL: 36122
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST,adobeereg.com,Proxy
@@ -16,6 +16,7 @@ HOST,api.waqi.info,Proxy
 HOST,aqi.aqicn.org,Proxy
 HOST,aurora-customization-usw2.lithium.com,Proxy
 HOST,bbs.boingboing.net,Proxy
+HOST,browser-intake-datadoghq.com,Proxy
 HOST,bybit.ada.support,Proxy
 HOST,cbsi.live.ott.irdeto.com,Proxy
 HOST,cbsplaylistserver.aws.syncbak.com,Proxy
@@ -51,6 +52,7 @@ HOST,ntp5.ntp-servers.net,Proxy
 HOST,ntp6.ntp-servers.net,Proxy
 HOST,ntp7.ntp-servers.net,Proxy
 HOST,ood.opsource.net,Proxy
+HOST,openai.qualtrics.com,Proxy
 HOST,public-us-pingsx.api.clonoth.com,Proxy
 HOST,q676790b.pmhcjk.com,Proxy
 HOST,rink.hockeyapp.net,Proxy
@@ -5613,9 +5615,12 @@ HOST-SUFFIX,adp.com,Proxy
 HOST-SUFFIX,adpl.org.hk,Proxy
 HOST-SUFFIX,adporn.cc,Proxy
 HOST-SUFFIX,adpornu.xyz,Proxy
+HOST-SUFFIX,ads-pixiv.net,Proxy
 HOST-SUFFIX,ads-twitter.com,Proxy
 HOST-SUFFIX,adsafeprotected.com,Proxy
 HOST-SUFFIX,adsense.com,Proxy
+HOST-SUFFIX,adsensecustomsearchads.com,Proxy
+HOST-SUFFIX,adsenseformobileapps.com,Proxy
 HOST-SUFFIX,adskcloud.com,Proxy
 HOST-SUFFIX,adskcloud.net,Proxy
 HOST-SUFFIX,adskeng.net,Proxy
@@ -5692,6 +5697,10 @@ HOST-SUFFIX,adventofcode.com,Proxy
 HOST-SUFFIX,adventuresbydisney.com,Proxy
 HOST-SUFFIX,advertfan.com,Proxy
 HOST-SUFFIX,advertisercommunity.com,Proxy
+HOST-SUFFIX,advertiserscommunity.com,Proxy
+HOST-SUFFIX,adwords-community.com,Proxy
+HOST-SUFFIX,adwords.com,Proxy
+HOST-SUFFIX,adwordsexpress.com,Proxy
 HOST-SUFFIX,adx.promo,Proxy
 HOST-SUFFIX,ae,Proxy
 HOST-SUFFIX,ae-ad-1.myhuaweicloud.com,Proxy
@@ -6590,6 +6599,8 @@ HOST-SUFFIX,apornotube.net,Proxy
 HOST-SUFFIX,aporntv.com,Proxy
 HOST-SUFFIX,apornvideo.com,Proxy
 HOST-SUFFIX,app,Proxy
+HOST-SUFFIX,app-ads-services.com,Proxy
+HOST-SUFFIX,app-analytics-services-att.com,Proxy
 HOST-SUFFIX,app-analytics-services.com,Proxy
 HOST-SUFFIX,app-dynamics.com,Proxy
 HOST-SUFFIX,app-measurement-cn.com,Proxy
@@ -9032,6 +9043,7 @@ HOST-SUFFIX,bluefootcms.com,Proxy
 HOST-SUFFIX,bluefuli.email,Proxy
 HOST-SUFFIX,bluehatil.com,Proxy
 HOST-SUFFIX,bluehatnights.com,Proxy
+HOST-SUFFIX,bluekai.com,Proxy
 HOST-SUFFIX,bluemix.com,Proxy
 HOST-SUFFIX,bluemix.net,Proxy
 HOST-SUFFIX,bluemv.net,Proxy
@@ -10980,7 +10992,6 @@ HOST-SUFFIX,click-sec.com,Proxy
 HOST-SUFFIX,click-url.com,Proxy
 HOST-SUFFIX,clickme.net,Proxy
 HOST-SUFFIX,clickserve.cc-dt.com,Proxy
-HOST-SUFFIX,clickserver.googleads.com,Proxy
 HOST-SUFFIX,clien.net,Proxy
 HOST-SUFFIX,climate-server.com,Proxy
 HOST-SUFFIX,cline.bot,Proxy
@@ -11147,7 +11158,6 @@ HOST-SUFFIX,cn.streetvoice.com,Proxy
 HOST-SUFFIX,cn02.me,Proxy
 HOST-SUFFIX,cn1.iuiu.com,Proxy
 HOST-SUFFIX,cnabc.com,Proxy
-HOST-SUFFIX,cnappinstall.googleadapis.com,Proxy
 HOST-SUFFIX,cnbc.com,Proxy
 HOST-SUFFIX,cnbccouncils.com,Proxy
 HOST-SUFFIX,cnbcfm.com,Proxy
@@ -11324,7 +11334,6 @@ HOST-SUFFIX,contactmagazine.net,Proxy
 HOST-SUFFIX,contactossexoecuador.com,Proxy
 HOST-SUFFIX,containersonaws.com,Proxy
 HOST-SUFFIX,contechacademy.com,Proxy
-HOST-SUFFIX,content.googleadapis.com,Proxy
 HOST-SUFFIX,contentful.com,Proxy
 HOST-SUFFIX,contentsquare.net,Proxy
 HOST-SUFFIX,contest.com,Proxy
@@ -12647,6 +12656,7 @@ HOST-SUFFIX,dotvpn.com,Proxy
 HOST-SUFFIX,doubibackup.com,Proxy
 HOST-SUFFIX,doubiyunbackup.com,Proxy
 HOST-SUFFIX,doubleclick-cn.net,Proxy
+HOST-SUFFIX,doubleclick.com,Proxy
 HOST-SUFFIX,doubleclick.net,Proxy
 HOST-SUFFIX,doublehop.me,Proxy
 HOST-SUFFIX,doublethinklab.org,Proxy
@@ -16316,6 +16326,9 @@ HOST-SUFFIX,google.net,Proxy
 HOST-SUFFIX,google.org,Proxy
 HOST-SUFFIX,google.ventures,Proxy
 HOST-SUFFIX,googleacquisitionmigration.com,Proxy
+HOST-SUFFIX,googleadapis.com,Proxy
+HOST-SUFFIX,googleads-cn.com,Proxy
+HOST-SUFFIX,googleads.com,Proxy
 HOST-SUFFIX,googleadservices-cn.com,Proxy
 HOST-SUFFIX,googleadservices.com,Proxy
 HOST-SUFFIX,googleanalytics.com,Proxy
@@ -18526,6 +18539,7 @@ HOST-SUFFIX,ilovexs.com,Proxy
 HOST-SUFFIX,ilulu.fun,Proxy
 HOST-SUFFIX,ilulu.live,Proxy
 HOST-SUFFIX,im,Proxy
+HOST-SUFFIX,im-apps.net,Proxy
 HOST-SUFFIX,im.tv,Proxy
 HOST-SUFFIX,imac-apple.com,Proxy
 HOST-SUFFIX,imac-applecomputer.com,Proxy
@@ -20727,6 +20741,7 @@ HOST-SUFFIX,ladbrokes.com,Proxy
 HOST-SUFFIX,laddervpn.com,Proxy
 HOST-SUFFIX,laddervpn.net,Proxy
 HOST-SUFFIX,ladies.com,Proxy
+HOST-SUFFIX,ladsp.com,Proxy
 HOST-SUFFIX,ladybaba.net,Proxy
 HOST-SUFFIX,ladyboygold.com,Proxy
 HOST-SUFFIX,ladyboypornonly.com,Proxy
@@ -22729,6 +22744,7 @@ HOST-SUFFIX,mobilemarketo.com,Proxy
 HOST-SUFFIX,mobileporngames.com,Proxy
 HOST-SUFFIX,mobilepornmovies.com,Proxy
 HOST-SUFFIX,mobilevrxxx.com,Proxy
+HOST-SUFFIX,mobilism.org,Proxy
 HOST-SUFFIX,mobmyanmar.com,Proxy
 HOST-SUFFIX,mobypicture.com,Proxy
 HOST-SUFFIX,mocha600.com,Proxy
@@ -23251,6 +23267,7 @@ HOST-SUFFIX,my99s.com,Proxy
 HOST-SUFFIX,my9nj.com,Proxy
 HOST-SUFFIX,myaccountglobalcash.com,Proxy
 HOST-SUFFIX,myactimes.com,Proxy
+HOST-SUFFIX,myadx.net,Proxy
 HOST-SUFFIX,myamateurgirls.net,Proxy
 HOST-SUFFIX,myamateurtv.com,Proxy
 HOST-SUFFIX,myanniu.com,Proxy
@@ -23740,6 +23757,7 @@ HOST-SUFFIX,neiworks.com,Proxy
 HOST-SUFFIX,nejm.org,Proxy
 HOST-SUFFIX,nekoslovakia.net,Proxy
 HOST-SUFFIX,nekoxxx.com,Proxy
+HOST-SUFFIX,nelreports.net,Proxy
 HOST-SUFFIX,nemesis2.qx.net,Proxy
 HOST-SUFFIX,nenastran.com,Proxy
 HOST-SUFFIX,nencao91.com,Proxy
@@ -26773,6 +26791,7 @@ HOST-SUFFIX,qviut.com,Proxy
 HOST-SUFFIX,qvodzy.org,Proxy
 HOST-SUFFIX,qw56.cc,Proxy
 HOST-SUFFIX,qwant.com,Proxy
+HOST-SUFFIX,qwapi.com,Proxy
 HOST-SUFFIX,qwe328.com,Proxy
 HOST-SUFFIX,qwen.com,Proxy
 HOST-SUFFIX,qx.net,Proxy
@@ -27557,6 +27576,8 @@ HOST-SUFFIX,sambhota.org,Proxy
 HOST-SUFFIX,samsclub,Proxy
 HOST-SUFFIX,samsung,Proxy
 HOST-SUFFIX,samsung.com,Proxy
+HOST-SUFFIX,samsungadhub.com,Proxy
+HOST-SUFFIX,samsungads.com,Proxy
 HOST-SUFFIX,samsungapps.com,Proxy
 HOST-SUFFIX,samsungcloud.com,Proxy
 HOST-SUFFIX,samsungconsent.com,Proxy
@@ -27939,6 +27960,7 @@ HOST-SUFFIX,serveusers.com,Proxy
 HOST-SUFFIX,services-apple.net,Proxy
 HOST-SUFFIX,services-exchange.com,Proxy
 HOST-SUFFIX,serviceshp.com,Proxy
+HOST-SUFFIX,serving-sys.com,Proxy
 HOST-SUFFIX,serviporno.com,Proxy
 HOST-SUFFIX,sesawe.net,Proxy
 HOST-SUFFIX,sesawe.org,Proxy
@@ -28762,6 +28784,7 @@ HOST-SUFFIX,sn666c.xyz,Proxy
 HOST-SUFFIX,snail.com,Proxy
 HOST-SUFFIX,snap-dev.net,Proxy
 HOST-SUFFIX,snap.com,Proxy
+HOST-SUFFIX,snapads.com,Proxy
 HOST-SUFFIX,snapchat.com,Proxy
 HOST-SUFFIX,snapdragonbooth.com,Proxy
 HOST-SUFFIX,snapex.com,Proxy
@@ -28795,6 +28818,7 @@ HOST-SUFFIX,sobt8.org,Proxy
 HOST-SUFFIX,socailcam.com,Proxy
 HOST-SUFFIX,socalbmw.com,Proxy
 HOST-SUFFIX,soccermatchpass.com,Proxy
+HOST-SUFFIX,socdm.com,Proxy
 HOST-SUFFIX,social.com,Proxy
 HOST-SUFFIX,social.datalabour.com,Proxy
 HOST-SUFFIX,socialblade.com,Proxy
@@ -30928,6 +30952,7 @@ HOST-SUFFIX,tubegals.com,Proxy
 HOST-SUFFIX,tubeislam.com,Proxy
 HOST-SUFFIX,tubelombia.net,Proxy
 HOST-SUFFIX,tubemature.tv,Proxy
+HOST-SUFFIX,tubemogul.com,Proxy
 HOST-SUFFIX,tubemovies4k.com,Proxy
 HOST-SUFFIX,tubeorigin.com,Proxy
 HOST-SUFFIX,tubepatrol.org,Proxy
@@ -32508,6 +32533,8 @@ HOST-SUFFIX,websnapr.com,Proxy
 HOST-SUFFIX,webtoons.com,Proxy
 HOST-SUFFIX,webtoonscorp.com,Proxy
 HOST-SUFFIX,webtype.com,Proxy
+HOST-SUFFIX,webvisor.com,Proxy
+HOST-SUFFIX,webvisor.org,Proxy
 HOST-SUFFIX,webwarper.net,Proxy
 HOST-SUFFIX,webworkerdaily.com,Proxy
 HOST-SUFFIX,wechatlawsuit.com,Proxy
@@ -34879,6 +34906,7 @@ HOST-SUFFIX,yabox6.com,Proxy
 HOST-SUFFIX,yabox9.com,Proxy
 HOST-SUFFIX,yaddal.tv,Proxy
 HOST-SUFFIX,yadori.club,Proxy
+HOST-SUFFIX,yads.tech,Proxy
 HOST-SUFFIX,yaeby.info,Proxy
 HOST-SUFFIX,yaeby.pro,Proxy
 HOST-SUFFIX,yageys.com,Proxy
@@ -34931,9 +34959,11 @@ HOST-SUFFIX,yandexcloud.net,Proxy
 HOST-SUFFIX,yandexcom.net,Proxy
 HOST-SUFFIX,yandexdataschool.com,Proxy
 HOST-SUFFIX,yandexgo.com,Proxy
+HOST-SUFFIX,yandexmetrica.com,Proxy
 HOST-SUFFIX,yandexwebcache.net,Proxy
 HOST-SUFFIX,yanghengjun.com,Proxy
 HOST-SUFFIX,yangjianli.com,Proxy
+HOST-SUFFIX,yango-ads.com,Proxy
 HOST-SUFFIX,yango-b2b.com,Proxy
 HOST-SUFFIX,yango-team.com,Proxy
 HOST-SUFFIX,yango-tech.com,Proxy

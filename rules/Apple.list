@@ -1,16 +1,16 @@
 # NAME: Apple
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-16 23:06:35
-# SOURCE: appshubcc/bett-rules@c899a24
-# HOST: 254
+# UPDATED: 2026-12-18 18:40:54
+# SOURCE: appshubcc/bett-rules@5e79eb1
+# HOST: 256
 # HOST-KEYWORD: 7
 # HOST-SUFFIX: 1564
 # HOST-WILDCARD: 15
 # IP-CIDR: 34
 # IP6-CIDR: 8
 # USER-AGENT: 23
-# TOTAL: 1905
+# TOTAL: 1907
 HOST,a1.mzstatic.com,Apple
 HOST,a2.mzstatic.com,Apple
 HOST,a3.mzstatic.com,Apple
@@ -21,6 +21,7 @@ HOST,adcdownload.apple.com.akadns.net,Apple
 HOST,amp-api-edge-lb-cn.itunes-apple.com.akadns.net,Apple
 HOST,amp-api-edge-lb.itunes-apple.com.akadns.net,Apple
 HOST,amp-api-edge.apps.apple.com,Apple
+HOST,amp-api-edge.media.apple.com,Apple
 HOST,amp-api-edge.music.apple.com,Apple
 HOST,amp-api-search-edge.apps.apple.com,Apple
 HOST,amp-api-updates.apps.apple.com,Apple
@@ -204,6 +205,7 @@ HOST,s2.mzstatic.com,Apple
 HOST,s3.mzstatic.com,Apple
 HOST,s4.mzstatic.com,Apple
 HOST,s5.mzstatic.com,Apple
+HOST,sandbox.itunes.apple.com,Apple
 HOST,se-edge.itunes.apple.com,Apple
 HOST,se2.itunes.apple.com,Apple
 HOST,search.itunes.apple.com,Apple
