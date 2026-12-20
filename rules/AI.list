@@ -1,11 +1,11 @@
 # NAME: AI
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-16 23:06:35
-# SOURCE: appshubcc/bett-rules@c899a24
+# UPDATED: 2026-12-20 18:16:27
+# SOURCE: appshubcc/bett-rules@ddcdc30
 # HOST: 45
-# HOST-SUFFIX: 196
-# TOTAL: 241
+# HOST-SUFFIX: 204
+# TOTAL: 249
 HOST,ai.google.dev,AI
 HOST,aicode.clients.google.com,AI
 HOST,aicode.clients6.google.com,AI
@@ -70,6 +70,7 @@ HOST-SUFFIX,anythingllm.com,AI
 HOST-SUFFIX,arena.ai,AI
 HOST-SUFFIX,artificialanalysis.ai,AI
 HOST-SUFFIX,bard.google.com,AI
+HOST-SUFFIX,bolt.new,AI
 HOST-SUFFIX,cerebras.ai,AI
 HOST-SUFFIX,chat.com,AI
 HOST-SUFFIX,chatbotclaude.com,AI
@@ -173,6 +174,9 @@ HOST-SUFFIX,langchain.com,AI
 HOST-SUFFIX,liveperson.net,AI
 HOST-SUFFIX,llama.com,AI
 HOST-SUFFIX,lmstudio.ai,AI
+HOST-SUFFIX,lovable.app,AI
+HOST-SUFFIX,lovable.dev,AI
+HOST-SUFFIX,lovableproject.com,AI
 HOST-SUFFIX,lovart.ai,AI
 HOST-SUFFIX,lpsnmedia.net,AI
 HOST-SUFFIX,magnific.com,AI
@@ -230,6 +234,8 @@ HOST-SUFFIX,sider.ai,AI
 HOST-SUFFIX,sora.com,AI
 HOST-SUFFIX,spicywriter.com,AI
 HOST-SUFFIX,stitch.withgoogle.com,AI
+HOST-SUFFIX,suno.ai,AI
+HOST-SUFFIX,suno.com,AI
 HOST-SUFFIX,syntx.ai,AI
 HOST-SUFFIX,tabbit.ai,AI
 HOST-SUFFIX,talkai.info,AI
@@ -240,6 +246,8 @@ HOST-SUFFIX,tripo3d.ai,AI
 HOST-SUFFIX,turn.livekit.cloud,AI
 HOST-SUFFIX,typesafe.ai,AI
 HOST-SUFFIX,undetectable.ai,AI
+HOST-SUFFIX,v0.app,AI
+HOST-SUFFIX,v0.dev,AI
 HOST-SUFFIX,vibes.ai,AI
 HOST-SUFFIX,windsurf.build,AI
 HOST-SUFFIX,windsurf.com,AI

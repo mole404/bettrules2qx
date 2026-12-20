@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-18 18:40:54
-# SOURCE: appshubcc/bett-rules@5e79eb1
+# UPDATED: 2026-12-20 18:16:27
+# SOURCE: appshubcc/bett-rules@ddcdc30
 # HOST: 76
 # HOST-KEYWORD: 26
-# HOST-SUFFIX: 36012
+# HOST-SUFFIX: 36018
 # USER-AGENT: 8
-# TOTAL: 36122
+# TOTAL: 36128
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST,adobeereg.com,Proxy
@@ -16400,6 +16400,7 @@ HOST-SUFFIX,gopivotal.com,Proxy
 HOST-SUFFIX,gopivotal.net,Proxy
 HOST-SUFFIX,goporngate.com,Proxy
 HOST-SUFFIX,goproxing.net,Proxy
+HOST-SUFFIX,goqsystem.com,Proxy
 HOST-SUFFIX,goragay.com,Proxy
 HOST-SUFFIX,gordonmoore.com,Proxy
 HOST-SUFFIX,gorecenter.com,Proxy
@@ -21341,6 +21342,7 @@ HOST-SUFFIX,lotte,Proxy
 HOST-SUFFIX,lotuslight.org.hk,Proxy
 HOST-SUFFIX,loufenggong.com,Proxy
 HOST-SUFFIX,louisvuitton.com,Proxy
+HOST-SUFFIX,lovableproject.com,Proxy
 HOST-SUFFIX,love4porn.com,Proxy
 HOST-SUFFIX,love6.tv,Proxy
 HOST-SUFFIX,love6av.com,Proxy
@@ -28273,6 +28275,7 @@ HOST-SUFFIX,sha2020.com,Proxy
 HOST-SUFFIX,sha2333.com,Proxy
 HOST-SUFFIX,sha3399.com,Proxy
 HOST-SUFFIX,shadbase.com,Proxy
+HOST-SUFFIX,shadcn.com,Proxy
 HOST-SUFFIX,shadeyouvpn.com,Proxy
 HOST-SUFFIX,shadowcomplex.com,Proxy
 HOST-SUFFIX,shadowfly.co,Proxy
@@ -31615,6 +31618,7 @@ HOST-SUFFIX,v-av.com,Proxy
 HOST-SUFFIX,v.aikanbot.com,Proxy
 HOST-SUFFIX,v.recipes,Proxy
 HOST-SUFFIX,v.roucdn,Proxy
+HOST-SUFFIX,v0.com,Proxy
 HOST-SUFFIX,v0307.com,Proxy
 HOST-SUFFIX,v11av.xyz,Proxy
 HOST-SUFFIX,v11av209.xyz,Proxy
@@ -31764,7 +31768,9 @@ HOST-SUFFIX,veporn.com,Proxy
 HOST-SUFFIX,vepornhd.club,Proxy
 HOST-SUFFIX,veporno.net,Proxy
 HOST-SUFFIX,vercel-dns.com,Proxy
+HOST-SUFFIX,vercel-insights.com,Proxy
 HOST-SUFFIX,vercel-status.com,Proxy
+HOST-SUFFIX,vercel-storage.com,Proxy
 HOST-SUFFIX,vercel.blog,Proxy
 HOST-SUFFIX,vercel.com,Proxy
 HOST-SUFFIX,vercel.events,Proxy

@@ -2,11 +2,11 @@
 
 Generated 16 categories. Counts below are rules per file.
 
-- **Direct**: 8370 rules (8165 from upstream, 205 from supplement, 3 unsupported dropped) — updated 2026-12-16 23:06:35
+- **Direct**: 8372 rules (8167 from upstream, 205 from supplement, 3 unsupported dropped) — updated 2026-12-20 18:16:27
 - **iCloud**: 62 rules (53 from upstream, 9 from supplement, 0 unsupported dropped) — updated 2026-12-04 13:25:02
 - **Apple**: 1907 rules (1709 from upstream, 198 from supplement, 0 unsupported dropped) — updated 2026-12-18 18:40:54
 - **Oracle**: 27 rules (19 from upstream, 8 from supplement, 0 unsupported dropped) — updated 2026-11-28 01:23:05
-- **AI**: 241 rules (241 from upstream, 0 from supplement, 1 unsupported dropped) — updated 2026-12-16 23:06:35
+- **AI**: 249 rules (249 from upstream, 0 from supplement, 1 unsupported dropped) — updated 2026-12-20 18:16:27
 - **Google**: 2162 rules (2104 from upstream, 58 from supplement, 2 unsupported dropped) — updated 2026-12-16 23:06:35
 - **Microsoft**: 899 rules (759 from upstream, 140 from supplement, 0 unsupported dropped) — updated 2026-11-28 01:23:05
 - **Twitter**: 49 rules (44 from upstream, 5 from supplement, 0 unsupported dropped) — updated 2026-11-28 01:23:05
@@ -15,6 +15,6 @@ Generated 16 categories. Counts below are rules per file.
 - **Steam**: 108 rules (85 from upstream, 23 from supplement, 0 unsupported dropped) — updated 2026-11-28 01:23:05
 - **Bilibili**: 55 rules (55 from upstream, 0 from supplement, 0 unsupported dropped) — updated 2026-11-30 12:23:46
 - **GlobalMedia**: 2061 rules (2061 from upstream, 0 from supplement, 32 unsupported dropped) — updated 2026-12-16 23:06:35
-- **Proxy**: 36122 rules (35122 from upstream, 1000 from supplement, 151 unsupported dropped) — updated 2026-12-18 18:40:54
-- **cn_ip**: 9388 rules (9388 from upstream, 0 from supplement, 0 unsupported dropped) — updated 2026-12-19 18:12:35
+- **Proxy**: 36128 rules (35128 from upstream, 1000 from supplement, 151 unsupported dropped) — updated 2026-12-20 18:16:27
+- **cn_ip**: 9390 rules (9390 from upstream, 0 from supplement, 0 unsupported dropped) — updated 2026-12-20 18:16:27
 - **Private**: 132 rules (132 from upstream, 0 from supplement, 1 unsupported dropped) — updated 2026-11-29 23:41:42
