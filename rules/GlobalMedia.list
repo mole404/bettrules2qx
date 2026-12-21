@@ -1,15 +1,15 @@
 # NAME: GlobalMedia
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-16 23:06:35
-# SOURCE: LM-Firefly/Rules@be55371
+# UPDATED: 2026-12-21 20:05:17
+# SOURCE: LM-Firefly/Rules@bdad1d1
 # HOST: 57
 # HOST-KEYWORD: 16
-# HOST-SUFFIX: 1461
+# HOST-SUFFIX: 1464
 # IP-CIDR: 304
 # IP6-CIDR: 200
 # USER-AGENT: 23
-# TOTAL: 2061
+# TOTAL: 2064
 HOST,7d1732c7c34624df5f1270e29cf8d1ea78695fd5.cws.conviva.com,GlobalMedia
 HOST,aod-dash-uk-live.akamaized.net,GlobalMedia
 HOST,aod-hls-uk-live.akamaized.net,GlobalMedia
@@ -1352,6 +1352,7 @@ HOST-SUFFIX,youtu.be,GlobalMedia
 HOST-SUFFIX,youtube,GlobalMedia
 HOST-SUFFIX,youtube-3rd-party.com,GlobalMedia
 HOST-SUFFIX,youtube-nocookie.com,GlobalMedia
+HOST-SUFFIX,youtube-ui.l.google.com,GlobalMedia
 HOST-SUFFIX,youtube.ae,GlobalMedia
 HOST-SUFFIX,youtube.al,GlobalMedia
 HOST-SUFFIX,youtube.am,GlobalMedia
@@ -1447,6 +1448,7 @@ HOST-SUFFIX,youtube.es,GlobalMedia
 HOST-SUFFIX,youtube.fi,GlobalMedia
 HOST-SUFFIX,youtube.fr,GlobalMedia
 HOST-SUFFIX,youtube.ge,GlobalMedia
+HOST-SUFFIX,youtube.googleapis.com,GlobalMedia
 HOST-SUFFIX,youtube.gr,GlobalMedia
 HOST-SUFFIX,youtube.gt,GlobalMedia
 HOST-SUFFIX,youtube.hk,GlobalMedia
@@ -1504,6 +1506,7 @@ HOST-SUFFIX,youtube.ug,GlobalMedia
 HOST-SUFFIX,youtube.uy,GlobalMedia
 HOST-SUFFIX,youtube.vn,GlobalMedia
 HOST-SUFFIX,youtubeeducation.com,GlobalMedia
+HOST-SUFFIX,youtubeembeddedplayer.googleapis.com,GlobalMedia
 HOST-SUFFIX,youtubefanfest.com,GlobalMedia
 HOST-SUFFIX,youtubegaming.com,GlobalMedia
 HOST-SUFFIX,youtubego.co.id,GlobalMedia
