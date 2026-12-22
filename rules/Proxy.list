@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-21 20:05:17
-# SOURCE: appshubcc/bett-rules@b080258
+# UPDATED: 2026-12-22 19:52:30
+# SOURCE: appshubcc/bett-rules@85deb82
 # HOST: 76
 # HOST-KEYWORD: 26
-# HOST-SUFFIX: 36044
+# HOST-SUFFIX: 36045
 # USER-AGENT: 8
-# TOTAL: 36154
+# TOTAL: 36155
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST,adobeereg.com,Proxy
@@ -32166,6 +32166,7 @@ HOST-SUFFIX,vodka,Proxy
 HOST-SUFFIX,vofolo.com,Proxy
 HOST-SUFFIX,voicettank.org,Proxy
 HOST-SUFFIX,vokevr.com,Proxy
+HOST-SUFFIX,volna.top,Proxy
 HOST-SUFFIX,volvo,Proxy
 HOST-SUFFIX,volvo.com,Proxy
 HOST-SUFFIX,volvobrandshop.com,Proxy
