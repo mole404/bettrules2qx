@@ -1,13 +1,13 @@
 # NAME: Direct
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-21 20:05:17
-# SOURCE: appshubcc/bett-rules@b080258
+# UPDATED: 2026-12-24 19:47:05
+# SOURCE: appshubcc/bett-rules@68a9fc3
 # HOST: 88
 # HOST-KEYWORD: 36
-# HOST-SUFFIX: 8251
+# HOST-SUFFIX: 8262
 # USER-AGENT: 1
-# TOTAL: 8376
+# TOTAL: 8387
 HOST,ai.zhaomi.cn,Direct
 HOST,ain.bgm.tv,Direct
 HOST,alt1-mtalk.google.com,Direct
@@ -969,6 +969,7 @@ HOST-SUFFIX,b612kaji.com,Direct
 HOST-SUFFIX,ba-hospital.com,Direct
 HOST-SUFFIX,babytree.com,Direct
 HOST-SUFFIX,babytreeimg.com,Direct
+HOST-SUFFIX,badjs.weixinbridge.com,Direct
 HOST-SUFFIX,badou.com,Direct
 HOST-SUFFIX,baicaf.com,Direct
 HOST-SUFFIX,baichuan-ai.com,Direct
@@ -1100,6 +1101,7 @@ HOST-SUFFIX,bdydns.cn,Direct
 HOST-SUFFIX,bdydns.com,Direct
 HOST-SUFFIX,bdydns.net,Direct
 HOST-SUFFIX,bdzjdsagslb.com,Direct
+HOST-SUFFIX,beacon.qq.com,Direct
 HOST-SUFFIX,bearychat.com,Direct
 HOST-SUFFIX,beckyroom.com,Direct
 HOST-SUFFIX,beie.org,Direct
@@ -1300,6 +1302,7 @@ HOST-SUFFIX,btschool.club,Direct
 HOST-SUFFIX,bubei.com.cn,Direct
 HOST-SUFFIX,budingscan.com,Direct
 HOST-SUFFIX,buf35.cn,Direct
+HOST-SUFFIX,bugly.qq.com,Direct
 HOST-SUFFIX,build9s.io,Direct
 HOST-SUFFIX,building.fun,Direct
 HOST-SUFFIX,buke999.com,Direct
@@ -2212,6 +2215,7 @@ HOST-SUFFIX,csdnimg.cn,Direct
 HOST-SUFFIX,csfounder.com,Direct
 HOST-SUFFIX,csg.cn,Direct
 HOST-SUFFIX,csindex.com.cn,Direct
+HOST-SUFFIX,csjplatform.com,Direct
 HOST-SUFFIX,csmjzs.com,Direct
 HOST-SUFFIX,cspro.org,Direct
 HOST-SUFFIX,csqaq.com,Direct
@@ -3391,6 +3395,7 @@ HOST-SUFFIX,gzwanju.com,Direct
 HOST-SUFFIX,gzyct.com,Direct
 HOST-SUFFIX,gzyctyxgs.cn,Direct
 HOST-SUFFIX,gzyowin.com,Direct
+HOST-SUFFIX,h-adashx.ut.taobao.com,Direct
 HOST-SUFFIX,h2os.com,Direct
 HOST-SUFFIX,h3c.com,Direct
 HOST-SUFFIX,h5uc.com,Direct
@@ -4836,7 +4841,10 @@ HOST-SUFFIX,lnlib.net,Direct
 HOST-SUFFIX,local-ip.online,Direct
 HOST-SUFFIX,lofter.com,Direct
 HOST-SUFFIX,log-global.aliyuncs.com,Direct
+HOST-SUFFIX,log-upload.mihoyo.com,Direct
+HOST-SUFFIX,log.zijieapi.com,Direct
 HOST-SUFFIX,logiseasy.com,Direct
+HOST-SUFFIX,logupdate.avlyun.sec.miui.com,Direct
 HOST-SUFFIX,longhoo.net,Direct
 HOST-SUFFIX,longmenshuju.com,Direct
 HOST-SUFFIX,longone.com.cn,Direct
@@ -5956,6 +5964,7 @@ HOST-SUFFIX,renren.com,Direct
 HOST-SUFFIX,renrendoc.com,Direct
 HOST-SUFFIX,researchgate.net,Direct
 HOST-SUFFIX,resset.com,Direct
+HOST-SUFFIX,retcode.taobao.com,Direct
 HOST-SUFFIX,rexpos.cn,Direct
 HOST-SUFFIX,right.com.cn,Direct
 HOST-SUFFIX,rmbgame.net,Direct
@@ -6872,6 +6881,7 @@ HOST-SUFFIX,tq121.com.cn,Direct
 HOST-SUFFIX,tr-test-ali.net,Direct
 HOST-SUFFIX,tr-test.net,Direct
 HOST-SUFFIX,tr-testboe.net,Direct
+HOST-SUFFIX,trace.qq.com,Direct
 HOST-SUFFIX,tracking-protection.cdn.mozilla.net,Direct
 HOST-SUFFIX,tracup.com,Direct
 HOST-SUFFIX,trademessenger.com,Direct
@@ -7087,6 +7097,7 @@ HOST-SUFFIX,v2mg.cn,Direct
 HOST-SUFFIX,v2xg.cn,Direct
 HOST-SUFFIX,v3mh.com,Direct
 HOST-SUFFIX,v5875.com,Direct
+HOST-SUFFIX,v6-adashx.ut.cainiao.com,Direct
 HOST-SUFFIX,value500.com,Direct
 HOST-SUFFIX,vamaker.com,Direct
 HOST-SUFFIX,vancl.com,Direct

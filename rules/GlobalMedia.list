@@ -1,15 +1,15 @@
 # NAME: GlobalMedia
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-21 20:05:17
-# SOURCE: LM-Firefly/Rules@bdad1d1
-# HOST: 57
-# HOST-KEYWORD: 16
-# HOST-SUFFIX: 1464
+# UPDATED: 2026-12-24 19:47:05
+# SOURCE: LM-Firefly/Rules@d80ec99
+# HOST: 63
+# HOST-KEYWORD: 15
+# HOST-SUFFIX: 1463
 # IP-CIDR: 304
 # IP6-CIDR: 200
 # USER-AGENT: 23
-# TOTAL: 2064
+# TOTAL: 2068
 HOST,7d1732c7c34624df5f1270e29cf8d1ea78695fd5.cws.conviva.com,GlobalMedia
 HOST,aod-dash-uk-live.akamaized.net,GlobalMedia
 HOST,aod-hls-uk-live.akamaized.net,GlobalMedia
@@ -35,11 +35,16 @@ HOST,edge.cwtv-vod-ext.top.comcast.net,GlobalMedia
 HOST,gamer-cds.cdn.hinet.net,GlobalMedia
 HOST,gamer2-cds.cdn.hinet.net,GlobalMedia
 HOST,hamifans.emome.net,GlobalMedia
+HOST,images-eu.ssl-images-amazon.com,GlobalMedia
+HOST,images-fe.ssl-images-amazon.com,GlobalMedia
+HOST,images-na.ssl-images-amazon.com,GlobalMedia
 HOST,itvpnpmobile-a.akamaihd.net,GlobalMedia
 HOST,lf16-effectcdn.byteeffecttos-g.com,GlobalMedia
 HOST,lf16-pkgcdn.pitaya-clientai.com,GlobalMedia
 HOST,litvfreemobile-hichannel.cdn.hinet.net,GlobalMedia
+HOST,msh.amazon.co.uk,GlobalMedia
 HOST,p16-tiktokcdn-com.akamaized.net,GlobalMedia
+HOST,prod.service.minerva.devices.a2z.com,GlobalMedia
 HOST,rthklive2-lh.akamaihd.net,GlobalMedia
 HOST,rthkradio1-live.akamaized.net,GlobalMedia
 HOST,rthkradio2-live.akamaized.net,GlobalMedia
@@ -55,6 +60,7 @@ HOST,sky.com,GlobalMedia
 HOST,sky.com.ssl.d1.sc.omtrdc.net,GlobalMedia
 HOST,sonyliveevents-nonssai.akamaized.net,GlobalMedia
 HOST,spotify.map.fastlylb.net,GlobalMedia
+HOST,static.siege-amazon.com,GlobalMedia
 HOST,trae-api-sg.mchost.guru,GlobalMedia
 HOST,vod-dash-uk-live.akamaized.net,GlobalMedia
 HOST,vod-dash-uk-live.bbcfmt.hs.llnwd.net,GlobalMedia
@@ -860,7 +866,6 @@ HOST-SUFFIX,linetv.tw,GlobalMedia
 HOST-SUFFIX,litix.io,GlobalMedia
 HOST-SUFFIX,litv.tv,GlobalMedia
 HOST-SUFFIX,livestream.com,GlobalMedia
-HOST-SUFFIX,llnwd.net,GlobalMedia
 HOST-SUFFIX,logx.optimizely.com,GlobalMedia
 HOST-SUFFIX,londonreal.tv,GlobalMedia
 HOST-SUFFIX,lucasfilm.com,GlobalMedia
@@ -1534,7 +1539,6 @@ HOST-SUFFIX,zeriamerikes.com,GlobalMedia
 HOST-KEYWORD,-spotify-com,GlobalMedia
 HOST-KEYWORD,-tiktokcdn-com,GlobalMedia
 HOST-KEYWORD,apiproxy-device-prod-nlb-,GlobalMedia
-HOST-KEYWORD,avoddashs,GlobalMedia
 HOST-KEYWORD,bbcfmt,GlobalMedia
 HOST-KEYWORD,bskyb,GlobalMedia
 HOST-KEYWORD,dualstack.apiproxy-,GlobalMedia
