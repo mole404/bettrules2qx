@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-22 19:52:30
-# SOURCE: appshubcc/bett-rules@85deb82
+# UPDATED: 2026-12-25 19:41:01
+# SOURCE: appshubcc/bett-rules@ff8e433
 # HOST: 76
 # HOST-KEYWORD: 26
-# HOST-SUFFIX: 36045
+# HOST-SUFFIX: 36050
 # USER-AGENT: 8
-# TOTAL: 36155
+# TOTAL: 36160
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST,adobeereg.com,Proxy
@@ -8771,6 +8771,7 @@ HOST-SUFFIX,binance.org,Proxy
 HOST-SUFFIX,binance.vision,Proxy
 HOST-SUFFIX,binanceapi.com,Proxy
 HOST-SUFFIX,binancecnt.com,Proxy
+HOST-SUFFIX,binancefuture.com,Proxy
 HOST-SUFFIX,binanceru.net,Proxy
 HOST-SUFFIX,binancezh.biz,Proxy
 HOST-SUFFIX,binancezh.cc,Proxy
@@ -12089,6 +12090,7 @@ HOST-SUFFIX,delltechnologiescapital.com,Proxy
 HOST-SUFFIX,delltechnologiesworld.com,Proxy
 HOST-SUFFIX,deloitte,Proxy
 HOST-SUFFIX,delta,Proxy
+HOST-SUFFIX,delta-dubbing.online,Proxy
 HOST-SUFFIX,deluxe.com.hk,Proxy
 HOST-SUFFIX,delvenetworks.com,Proxy
 HOST-SUFFIX,dem32.com,Proxy
@@ -27084,6 +27086,7 @@ HOST-SUFFIX,redditmedia.com,Proxy
 HOST-SUFFIX,redditspace.com,Proxy
 HOST-SUFFIX,redditstatic.com,Proxy
 HOST-SUFFIX,redditstatus.com,Proxy
+HOST-SUFFIX,reddituploads.com,Proxy
 HOST-SUFFIX,redfaptube.com,Proxy
 HOST-SUFFIX,redfin.com,Proxy
 HOST-SUFFIX,redgifs.com,Proxy
@@ -31792,6 +31795,7 @@ HOST-SUFFIX,veopool.pw,Proxy
 HOST-SUFFIX,veporn.com,Proxy
 HOST-SUFFIX,vepornhd.club,Proxy
 HOST-SUFFIX,veporno.net,Proxy
+HOST-SUFFIX,vercel-analytics.com,Proxy
 HOST-SUFFIX,vercel-dns.com,Proxy
 HOST-SUFFIX,vercel-insights.com,Proxy
 HOST-SUFFIX,vercel-status.com,Proxy
@@ -31799,6 +31803,7 @@ HOST-SUFFIX,vercel-storage.com,Proxy
 HOST-SUFFIX,vercel.blog,Proxy
 HOST-SUFFIX,vercel.com,Proxy
 HOST-SUFFIX,vercel.events,Proxy
+HOST-SUFFIX,vercel.link,Proxy
 HOST-SUFFIX,vercel.live,Proxy
 HOST-SUFFIX,vercel.pub,Proxy
 HOST-SUFFIX,vercel.store,Proxy
