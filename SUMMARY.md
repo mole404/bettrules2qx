@@ -2,7 +2,7 @@
 
 Generated 16 categories. Counts below are rules per file.
 
-- **Direct**: 8387 rules (8182 from upstream, 205 from supplement, 3 unsupported dropped) — updated 2026-12-24 19:47:05
+- **Direct**: 8389 rules (8184 from upstream, 205 from supplement, 3 unsupported dropped) — updated 2026-12-26 19:09:48
 - **iCloud**: 62 rules (53 from upstream, 9 from supplement, 0 unsupported dropped) — updated 2026-12-04 13:25:02
 - **Apple**: 1907 rules (1709 from upstream, 198 from supplement, 0 unsupported dropped) — updated 2026-12-18 18:40:54
 - **Oracle**: 27 rules (19 from upstream, 8 from supplement, 0 unsupported dropped) — updated 2026-11-28 01:23:05
