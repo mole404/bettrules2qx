@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-25 19:41:01
-# SOURCE: appshubcc/bett-rules@ff8e433
+# UPDATED: 2026-12-27 19:18:45
+# SOURCE: appshubcc/bett-rules@09e6544
 # HOST: 76
 # HOST-KEYWORD: 26
-# HOST-SUFFIX: 36050
+# HOST-SUFFIX: 36063
 # USER-AGENT: 8
-# TOTAL: 36160
+# TOTAL: 36173
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST,adobeereg.com,Proxy
@@ -6443,6 +6443,7 @@ HOST-SUFFIX,ankiweb.net,Proxy
 HOST-SUFFIX,annamilk.com,Proxy
 HOST-SUFFIX,annas-archive.org,Proxy
 HOST-SUFFIX,annatam.com,Proxy
+HOST-SUFFIX,anntw.com,Proxy
 HOST-SUFFIX,annualpelvicexam.com,Proxy
 HOST-SUFFIX,annualreviews.org,Proxy
 HOST-SUFFIX,anobii.com,Proxy
@@ -7037,6 +7038,7 @@ HOST-SUFFIX,asiaone.com,Proxy
 HOST-SUFFIX,asiaqualityfocus.com,Proxy
 HOST-SUFFIX,asiasociety.org,Proxy
 HOST-SUFFIX,asiatgp.com,Proxy
+HOST-SUFFIX,asiatimes.com,Proxy
 HOST-SUFFIX,asjmapihost.cc,Proxy
 HOST-SUFFIX,ask.com,Proxy
 HOST-SUFFIX,askfacebook.net,Proxy
@@ -10623,6 +10625,7 @@ HOST-SUFFIX,cherrysave.com,Proxy
 HOST-SUFFIX,chess.com,Proxy
 HOST-SUFFIX,chesscomfiles.com,Proxy
 HOST-SUFFIX,chhongbi.org,Proxy
+HOST-SUFFIX,chiangraitimes.com,Proxy
 HOST-SUFFIX,chianxv.buzz,Proxy
 HOST-SUFFIX,chicagolandbmw.com,Proxy
 HOST-SUFFIX,chicagoncmtv.com,Proxy
@@ -16589,6 +16592,7 @@ HOST-SUFFIX,guishan.org,Proxy
 HOST-SUFFIX,gumgum.com,Proxy
 HOST-SUFFIX,gumroad.com,Proxy
 HOST-SUFFIX,gun-world.net,Proxy
+HOST-SUFFIX,gunosy.com,Proxy
 HOST-SUFFIX,gunsamerica.com,Proxy
 HOST-SUFFIX,gunsandammo.com,Proxy
 HOST-SUFFIX,gunzblazing.com,Proxy
@@ -18185,6 +18189,7 @@ HOST-SUFFIX,i-book.com,Proxy
 HOST-SUFFIX,i-book.net,Proxy
 HOST-SUFFIX,i-cable.com,Proxy
 HOST-SUFFIX,i-cablecomm.com,Proxy
+HOST-SUFFIX,i-meihua.com,Proxy
 HOST-SUFFIX,i-o-u.info,Proxy
 HOST-SUFFIX,i-scmp.com,Proxy
 HOST-SUFFIX,i.111666.best,Proxy
@@ -19191,6 +19196,7 @@ HOST-SUFFIX,izihost.org,Proxy
 HOST-SUFFIX,izles.net,Proxy
 HOST-SUFFIX,izlesem.org,Proxy
 HOST-SUFFIX,izmirautodeskegitimleri.com,Proxy
+HOST-SUFFIX,j-cast.com,Proxy
 HOST-SUFFIX,j09766.com,Proxy
 HOST-SUFFIX,j20cloud.xyz,Proxy
 HOST-SUFFIX,j2d8.com,Proxy
@@ -23915,6 +23921,7 @@ HOST-SUFFIX,newsmax.com,Proxy
 HOST-SUFFIX,newsmaxtv.com,Proxy
 HOST-SUFFIX,newsnowfox.com,Proxy
 HOST-SUFFIX,newspeak.cc,Proxy
+HOST-SUFFIX,newspicks.com,Proxy
 HOST-SUFFIX,newssyndication.com,Proxy
 HOST-SUFFIX,newstamago.com,Proxy
 HOST-SUFFIX,newstapa.org,Proxy
@@ -24019,6 +24026,7 @@ HOST-SUFFIX,nicolepeters.com,Proxy
 HOST-SUFFIX,niconico.com,Proxy
 HOST-SUFFIX,nie0.com,Proxy
 HOST-SUFFIX,nieai.me,Proxy
+HOST-SUFFIX,nifty.com,Proxy
 HOST-SUFFIX,niftygateway.com,Proxy
 HOST-SUFFIX,nighost.org,Proxy
 HOST-SUFFIX,night.livedoor.biz,Proxy
@@ -28737,6 +28745,7 @@ HOST-SUFFIX,sling.com,Proxy
 HOST-SUFFIX,slinginternational.com,Proxy
 HOST-SUFFIX,slinkset.com,Proxy
 HOST-SUFFIX,slotbitches.com,Proxy
+HOST-SUFFIX,slownews.com,Proxy
 HOST-SUFFIX,slutload.com,Proxy
 HOST-SUFFIX,slutmoonbeam.com,Proxy
 HOST-SUFFIX,sluts.xyz,Proxy
@@ -28771,6 +28780,7 @@ HOST-SUFFIX,smartfea.com,Proxy
 HOST-SUFFIX,smarthide.com,Proxy
 HOST-SUFFIX,smartmailcloud.com,Proxy
 HOST-SUFFIX,smartnastran.com,Proxy
+HOST-SUFFIX,smartnews.com,Proxy
 HOST-SUFFIX,smartone.com,Proxy
 HOST-SUFFIX,smartoneholdings.com,Proxy
 HOST-SUFFIX,smartonerobotics.com,Proxy
@@ -30048,8 +30058,11 @@ HOST-SUFFIX,thai69.com,Proxy
 HOST-SUFFIX,thaichix.com,Proxy
 HOST-SUFFIX,thaicn.com,Proxy
 HOST-SUFFIX,thaicuties.com,Proxy
+HOST-SUFFIX,thaiexaminer.com,Proxy
 HOST-SUFFIX,thaigirls.net,Proxy
 HOST-SUFFIX,thaigirls100.net,Proxy
+HOST-SUFFIX,thaipbsworld.com,Proxy
+HOST-SUFFIX,thaipublica.org,Proxy
 HOST-SUFFIX,thanksloyalty.com,Proxy
 HOST-SUFFIX,thawte.com,Proxy
 HOST-SUFFIX,thd,Proxy
