@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-27 19:18:45
-# SOURCE: appshubcc/bett-rules@09e6544
+# UPDATED: 2026-12-29 20:59:46
+# SOURCE: appshubcc/bett-rules@0420b5b
 # HOST: 76
 # HOST-KEYWORD: 26
-# HOST-SUFFIX: 36063
+# HOST-SUFFIX: 36069
 # USER-AGENT: 8
-# TOTAL: 36173
+# TOTAL: 36179
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST,adobeereg.com,Proxy
@@ -29338,6 +29338,7 @@ HOST-SUFFIX,steemit.com,Proxy
 HOST-SUFFIX,steezylist.com,Proxy
 HOST-SUFFIX,steganos.com,Proxy
 HOST-SUFFIX,steganos.net,Proxy
+HOST-SUFFIX,stel.com,Proxy
 HOST-SUFFIX,stellasora.global,Proxy
 HOST-SUFFIX,stepchina.com,Proxy
 HOST-SUFFIX,stepdaughter.love,Proxy
@@ -31676,6 +31677,7 @@ HOST-SUFFIX,v2box.net,Proxy
 HOST-SUFFIX,v2cross.com,Proxy
 HOST-SUFFIX,v2ex.co,Proxy
 HOST-SUFFIX,v2ex.com,Proxy
+HOST-SUFFIX,v2ex.pro,Proxy
 HOST-SUFFIX,v2fly.org,Proxy
 HOST-SUFFIX,v2mm.tech,Proxy
 HOST-SUFFIX,v2ny.com,Proxy
@@ -35436,12 +35438,14 @@ HOST-SUFFIX,youtube,Proxy
 HOST-SUFFIX,youtube-3rd-party.com,Proxy
 HOST-SUFFIX,youtube-nocookie.com,Proxy
 HOST-SUFFIX,youtube.co,Proxy
+HOST-SUFFIX,youtube.co.me,Proxy
 HOST-SUFFIX,youtube.com,Proxy
 HOST-SUFFIX,youtube.com.co,Proxy
 HOST-SUFFIX,youtube.com.hk,Proxy
 HOST-SUFFIX,youtube.hk,Proxy
 HOST-SUFFIX,youtube.me,Proxy
 HOST-SUFFIX,youtube.tv,Proxy
+HOST-SUFFIX,youtubebrandcast.com,Proxy
 HOST-SUFFIX,youtubecisco.com,Proxy
 HOST-SUFFIX,youtubecn.com,Proxy
 HOST-SUFFIX,youtubeeducation.com,Proxy
@@ -35450,7 +35454,9 @@ HOST-SUFFIX,youtubegaming.com,Proxy
 HOST-SUFFIX,youtubego.com,Proxy
 HOST-SUFFIX,youtubekids.com,Proxy
 HOST-SUFFIX,youtubemobilesupport.com,Proxy
+HOST-SUFFIX,youtubemusic.com,Proxy
 HOST-SUFFIX,youtubers.me,Proxy
+HOST-SUFFIX,youtubetv.com,Proxy
 HOST-SUFFIX,youtubeunblocked.live,Proxy
 HOST-SUFFIX,youtubewebproxy.com,Proxy
 HOST-SUFFIX,youversion.com,Proxy

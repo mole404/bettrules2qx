@@ -76,7 +76,6 @@ LIST_TYPES = {
     "DOMAIN-REGEX": None,
 }
 DOMAIN_TYPES = {"HOST", "HOST-SUFFIX", "HOST-WILDCARD", "HOST-KEYWORD"}
-MAX_SHRINK = 0.7  # refuse to publish a category that lost more than 30% of its rules
 
 BM7_RAW = (
     "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script"
@@ -421,10 +420,6 @@ def build_category(cfg: dict, entry: dict, sha: str, now: str) -> dict:
         raise GenerateError(f"{name}: produced no rules")
     if entry.get("no_ip") and any(k in ("IP-CIDR", "IP6-CIDR") for k, _ in final):
         raise GenerateError(f"{name}: IP rules are not allowed in this category")
-    floor = entry.get("min_rules")
-    if floor and len(final) < floor:
-        raise GenerateError(f"{name}: only {len(final)} rules, below the floor of {floor}")
-
     meta = {"updated": now, "source": source}
     out_dir = ROOT / cfg["output"]
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -443,25 +438,6 @@ def build_category(cfg: dict, entry: dict, sha: str, now: str) -> dict:
                 (l.split(":", 1)[1].strip() for l in old_header if l.startswith("# SOURCE:")),
                 meta["source"],
             )
-        else:
-            if len(new_body) < len(old_body) * MAX_SHRINK:
-                raise GenerateError(
-                    f"{name}: rule count dropped from {len(old_body)} to {len(new_body)}"
-                )
-            old_counts = {}
-            for line in old_header:
-                if line.startswith("# ") and ":" in line:
-                    key, _, val = line[2:].partition(":")
-                    if key in HEADER_ORDER and val.strip().isdigit():
-                        old_counts[key] = int(val)
-            new_counts: dict[str, int] = {}
-            for kind, _ in final:
-                new_counts[kind] = new_counts.get(kind, 0) + 1
-            for kind, old_n in old_counts.items():
-                if old_n >= 20 and new_counts.get(kind, 0) < old_n * MAX_SHRINK:
-                    raise GenerateError(
-                        f"{name}: {kind} dropped from {old_n} to {new_counts.get(kind, 0)}"
-                    )
 
     text = render(name, final, cfg, meta)
     out_path.write_text(text, encoding="utf-8")

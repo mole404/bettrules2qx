@@ -1,13 +1,15 @@
 # NAME: Twitter
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-11-28 01:23:05
-# SOURCE: appshubcc/bett-rules@3abd507
+# UPDATED: 2026-12-29 20:59:46
+# SOURCE: appshubcc/bett-rules@0420b5b
+# HOST: 1
 # HOST-KEYWORD: 1
 # HOST-SUFFIX: 27
 # IP-CIDR: 18
 # IP6-CIDR: 3
-# TOTAL: 49
+# TOTAL: 50
+HOST,o30969.ingest.us.sentry.io,Twitter
 HOST-SUFFIX,ads-twitter.com,Twitter
 HOST-SUFFIX,cms-twdigitalassets.com,Twitter
 HOST-SUFFIX,grok.com,Twitter

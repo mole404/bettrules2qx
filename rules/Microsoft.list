@@ -1,14 +1,14 @@
 # NAME: Microsoft
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-11-28 01:23:05
-# SOURCE: appshubcc/bett-rules@3abd507
-# HOST: 121
+# UPDATED: 2026-12-29 20:59:46
+# SOURCE: appshubcc/bett-rules@0420b5b
+# HOST: 101
 # HOST-KEYWORD: 4
 # HOST-SUFFIX: 770
 # HOST-WILDCARD: 1
 # USER-AGENT: 3
-# TOTAL: 899
+# TOTAL: 879
 HOST,aurora-customization-usw2.lithium.com,Microsoft
 HOST,az764295.vo.msecnd.net,Microsoft
 HOST,azure.microsoft.com,Microsoft
@@ -81,26 +81,6 @@ HOST,packages.microsoft.com,Microsoft
 HOST,poshtestgallery.cloudapp.net,Microsoft
 HOST,prodforza.blob.core.windows.net,Microsoft
 HOST,production-copilot-host-westus.webpubsub.azure.com,Microsoft
-HOST,productionresultssa0.blob.core.windows.net,Microsoft
-HOST,productionresultssa1.blob.core.windows.net,Microsoft
-HOST,productionresultssa10.blob.core.windows.net,Microsoft
-HOST,productionresultssa11.blob.core.windows.net,Microsoft
-HOST,productionresultssa12.blob.core.windows.net,Microsoft
-HOST,productionresultssa13.blob.core.windows.net,Microsoft
-HOST,productionresultssa14.blob.core.windows.net,Microsoft
-HOST,productionresultssa15.blob.core.windows.net,Microsoft
-HOST,productionresultssa16.blob.core.windows.net,Microsoft
-HOST,productionresultssa17.blob.core.windows.net,Microsoft
-HOST,productionresultssa18.blob.core.windows.net,Microsoft
-HOST,productionresultssa19.blob.core.windows.net,Microsoft
-HOST,productionresultssa2.blob.core.windows.net,Microsoft
-HOST,productionresultssa3.blob.core.windows.net,Microsoft
-HOST,productionresultssa4.blob.core.windows.net,Microsoft
-HOST,productionresultssa5.blob.core.windows.net,Microsoft
-HOST,productionresultssa6.blob.core.windows.net,Microsoft
-HOST,productionresultssa7.blob.core.windows.net,Microsoft
-HOST,productionresultssa8.blob.core.windows.net,Microsoft
-HOST,productionresultssa9.blob.core.windows.net,Microsoft
 HOST,psg-int-centralus.cloudapp.net,Microsoft
 HOST,psg-int-eastus.cloudapp.net,Microsoft
 HOST,rink.hockeyapp.net,Microsoft

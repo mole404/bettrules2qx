@@ -1,16 +1,16 @@
 # NAME: Apple
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-18 18:40:54
-# SOURCE: appshubcc/bett-rules@5e79eb1
-# HOST: 256
+# UPDATED: 2026-12-29 20:59:46
+# SOURCE: appshubcc/bett-rules@0420b5b
+# HOST: 257
 # HOST-KEYWORD: 7
 # HOST-SUFFIX: 1564
 # HOST-WILDCARD: 15
 # IP-CIDR: 34
 # IP6-CIDR: 8
 # USER-AGENT: 23
-# TOTAL: 1907
+# TOTAL: 1908
 HOST,a1.mzstatic.com,Apple
 HOST,a2.mzstatic.com,Apple
 HOST,a3.mzstatic.com,Apple
@@ -91,6 +91,7 @@ HOST,cstat.apple.com,Apple
 HOST,cstat.cdn-apple.com,Apple
 HOST,dd-cdn.origin-apple.com.akadns.net,Apple
 HOST,dejavu.apple.com,Apple
+HOST,device-config.pcms.apple.com,Apple
 HOST,devimages-cdn.apple.com,Apple
 HOST,devstreaming-cdn.apple.com,Apple
 HOST,discussionschinese.apple.com,Apple

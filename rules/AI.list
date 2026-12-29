@@ -1,11 +1,11 @@
 # NAME: AI
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-25 19:41:01
-# SOURCE: appshubcc/bett-rules@ff8e433
-# HOST: 54
-# HOST-SUFFIX: 199
-# TOTAL: 253
+# UPDATED: 2026-12-29 20:59:46
+# SOURCE: appshubcc/bett-rules@0420b5b
+# HOST: 55
+# HOST-SUFFIX: 200
+# TOTAL: 255
 HOST,aicode.clients.google.com,AI
 HOST,aicode.clients6.google.com,AI
 HOST,aicode.googleapis.com,AI
@@ -58,6 +58,7 @@ HOST,production-copilot-host-westus.webpubsub.azure.com,AI
 HOST,production-openaicom-storage.azureedge.net,AI
 HOST,robinfrontend-pa.googleapis.com,AI
 HOST,servd-anthropic-website.b-cdn.net,AI
+HOST,stitch.googleapis.com,AI
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,AI
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,AI
 HOST-SUFFIX,agentclientprotocol.com,AI
@@ -237,6 +238,7 @@ HOST-SUFFIX,searchgpt.com,AI
 HOST-SUFFIX,sider.ai,AI
 HOST-SUFFIX,sora.com,AI
 HOST-SUFFIX,spicywriter.com,AI
+HOST-SUFFIX,stitch.google.com,AI
 HOST-SUFFIX,stitch.withgoogle.com,AI
 HOST-SUFFIX,suno.ai,AI
 HOST-SUFFIX,suno.com,AI
