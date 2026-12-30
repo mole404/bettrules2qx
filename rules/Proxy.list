@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-29 20:59:46
-# SOURCE: appshubcc/bett-rules@0420b5b
+# UPDATED: 2026-12-30 20:03:24
+# SOURCE: appshubcc/bett-rules@434380c
 # HOST: 76
 # HOST-KEYWORD: 26
-# HOST-SUFFIX: 36069
+# HOST-SUFFIX: 36073
 # USER-AGENT: 8
-# TOTAL: 36179
+# TOTAL: 36183
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST,adobeereg.com,Proxy
@@ -18809,6 +18809,7 @@ HOST-SUFFIX,instructure.com,Proxy
 HOST-SUFFIX,instv38.com,Proxy
 HOST-SUFFIX,insuyo.xyz,Proxy
 HOST-SUFFIX,int,Proxy
+HOST-SUFFIX,int-azure-api.net,Proxy
 HOST-SUFFIX,intagram.com,Proxy
 HOST-SUFFIX,intagrm.com,Proxy
 HOST-SUFFIX,intc.com,Proxy
@@ -23591,6 +23592,7 @@ HOST-SUFFIX,nan-net.com,Proxy
 HOST-SUFFIX,nanairo.co,Proxy
 HOST-SUFFIX,nanmuxuan.com,Proxy
 HOST-SUFFIX,nannyspy.com,Proxy
+HOST-SUFFIX,nano.org,Proxy
 HOST-SUFFIX,nanojav.com,Proxy
 HOST-SUFFIX,nanopool.org,Proxy
 HOST-SUFFIX,nanrenbense.monster,Proxy
@@ -31578,6 +31580,7 @@ HOST-SUFFIX,usus.cc,Proxy
 HOST-SUFFIX,usvimosquito.com,Proxy
 HOST-SUFFIX,usvimosquitoproject.com,Proxy
 HOST-SUFFIX,utdstc.com,Proxy
+HOST-SUFFIX,utopia.cool,Proxy
 HOST-SUFFIX,utopianpal.com,Proxy
 HOST-SUFFIX,utorrent.com,Proxy
 HOST-SUFFIX,uu-gg.com,Proxy
@@ -32824,6 +32827,7 @@ HOST-SUFFIX,wimue.com,Proxy
 HOST-SUFFIX,windmillvpn.net,Proxy
 HOST-SUFFIX,windows,Proxy
 HOST-SUFFIX,windows-int.net,Proxy
+HOST-SUFFIX,windows-ppe.net,Proxy
 HOST-SUFFIX,windows.com,Proxy
 HOST-SUFFIX,windows.net,Proxy
 HOST-SUFFIX,windows8.hk,Proxy

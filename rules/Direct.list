@@ -1,13 +1,13 @@
 # NAME: Direct
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-29 20:59:46
-# SOURCE: appshubcc/bett-rules@0420b5b
+# UPDATED: 2026-12-30 20:03:24
+# SOURCE: appshubcc/bett-rules@434380c
 # HOST: 88
 # HOST-KEYWORD: 36
-# HOST-SUFFIX: 8265
+# HOST-SUFFIX: 8293
 # USER-AGENT: 1
-# TOTAL: 8390
+# TOTAL: 8418
 HOST,ai.zhaomi.cn,Direct
 HOST,ain.bgm.tv,Direct
 HOST,alt1-mtalk.google.com,Direct
@@ -667,6 +667,7 @@ HOST-SUFFIX,aihst8.com,Direct
 HOST-SUFFIX,aihuishou.com,Direct
 HOST-SUFFIX,aiketour.com,Direct
 HOST-SUFFIX,aiops.com,Direct
+HOST-SUFFIX,aipage.cn,Direct
 HOST-SUFFIX,aipage.com,Direct
 HOST-SUFFIX,aipai.com,Direct
 HOST-SUFFIX,aiqicha.cn,Direct
@@ -797,6 +798,12 @@ HOST-SUFFIX,allday.work,Direct
 HOST-SUFFIX,allflow.cn,Direct
 HOST-SUFFIX,allhistory.com,Direct
 HOST-SUFFIX,alloyteam.com,Direct
+HOST-SUFFIX,allsaints.group,Direct
+HOST-SUFFIX,allsaints.site,Direct
+HOST-SUFFIX,allsaints.tv,Direct
+HOST-SUFFIX,allsaintsapp.cn,Direct
+HOST-SUFFIX,allsaintsm.com,Direct
+HOST-SUFFIX,allsaintsmusic.com,Direct
 HOST-SUFFIX,allwinnertech.com,Direct
 HOST-SUFFIX,allyes.com,Direct
 HOST-SUFFIX,alookweb.com,Direct
@@ -915,6 +922,11 @@ HOST-SUFFIX,asklib.com,Direct
 HOST-SUFFIX,asklink.com,Direct
 HOST-SUFFIX,asktug.com,Direct
 HOST-SUFFIX,asmlink.cn,Direct
+HOST-SUFFIX,asofme.cn,Direct
+HOST-SUFFIX,asofme.com,Direct
+HOST-SUFFIX,asofone.cn,Direct
+HOST-SUFFIX,asofone.com,Direct
+HOST-SUFFIX,asofone.xyz,Direct
 HOST-SUFFIX,astral-vector.com,Direct
 HOST-SUFFIX,atatech.org,Direct
 HOST-SUFFIX,atianqi.com,Direct
@@ -990,6 +1002,7 @@ HOST-SUFFIX,baidufree.com,Direct
 HOST-SUFFIX,baidupan.com,Direct
 HOST-SUFFIX,baidupcs.com,Direct
 HOST-SUFFIX,baidustatic.com,Direct
+HOST-SUFFIX,baiduyijian.com,Direct
 HOST-SUFFIX,baiduyuncdn.cn,Direct
 HOST-SUFFIX,baiduyuncdn.com,Direct
 HOST-SUFFIX,baiduyuncdn.net,Direct
@@ -1056,6 +1069,7 @@ HOST-SUFFIX,bce-cdn.cn,Direct
 HOST-SUFFIX,bce-cdn.com,Direct
 HOST-SUFFIX,bce-cdn.net,Direct
 HOST-SUFFIX,bcebos.com,Direct
+HOST-SUFFIX,bcehost.com,Direct
 HOST-SUFFIX,bcelive.com,Direct
 HOST-SUFFIX,bcfmglobal.com,Direct
 HOST-SUFFIX,bcvbw.com,Direct
@@ -1530,6 +1544,7 @@ HOST-SUFFIX,cczq.com,Direct
 HOST-SUFFIX,cczq.net,Direct
 HOST-SUFFIX,cd120.com,Direct
 HOST-SUFFIX,cd120.info,Direct
+HOST-SUFFIX,cddyjy.com,Direct
 HOST-SUFFIX,cdkeynogap.com,Direct
 HOST-SUFFIX,cdn-go.cn,Direct
 HOST-SUFFIX,cdn30.org,Direct
@@ -1709,6 +1724,7 @@ HOST-SUFFIX,cgames.com,Direct
 HOST-SUFFIX,cgbchina.com.cn,Direct
 HOST-SUFFIX,cgigc.com.cn,Direct
 HOST-SUFFIX,cgpeers.com,Direct
+HOST-SUFFIX,cgsan.com,Direct
 HOST-SUFFIX,cgws.com,Direct
 HOST-SUFFIX,cgyouxi.com,Direct
 HOST-SUFFIX,ch.com,Direct
@@ -2052,6 +2068,7 @@ HOST-SUFFIX,cmpay.com,Direct
 HOST-SUFFIX,cmread.com,Direct
 HOST-SUFFIX,cmvideo.cn,Direct
 HOST-SUFFIX,cn-beijing.aliyuncs.com,Direct
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,Direct
 HOST-SUFFIX,cn-chengdu.aliyuncs.com,Direct
 HOST-SUFFIX,cn-guangzhou.aliyuncs.com,Direct
 HOST-SUFFIX,cn-hangzhou.aliyuncs.com,Direct
@@ -2310,6 +2327,7 @@ HOST-SUFFIX,cyctapp.com,Direct
 HOST-SUFFIX,cydiabc.top,Direct
 HOST-SUFFIX,cyol.com,Direct
 HOST-SUFFIX,cyol.net,Direct
+HOST-SUFFIX,cysuo.com,Direct
 HOST-SUFFIX,cyts.com,Direct
 HOST-SUFFIX,cytxl.com.cn,Direct
 HOST-SUFFIX,cyzone.cn,Direct
@@ -2348,6 +2366,7 @@ HOST-SUFFIX,daogou.ai,Direct
 HOST-SUFFIX,daojia.com,Direct
 HOST-SUFFIX,daotudashi.com,Direct
 HOST-SUFFIX,daovoice.io,Direct
+HOST-SUFFIX,dashscope.aliyuncs.com,Direct
 HOST-SUFFIX,datacon.org.cn,Direct
 HOST-SUFFIX,dataeye.com,Direct
 HOST-SUFFIX,datasea.cn,Direct
@@ -4429,6 +4448,7 @@ HOST-SUFFIX,kcbebank.com,Direct
 HOST-SUFFIX,kcdnvip.com,Direct
 HOST-SUFFIX,kcttpa.com,Direct
 HOST-SUFFIX,kd100.com,Direct
+HOST-SUFFIX,kdgalaxy.com,Direct
 HOST-SUFFIX,kdocs.cn,Direct
 HOST-SUFFIX,kdslife.com,Direct
 HOST-SUFFIX,ke.com,Direct
@@ -5116,6 +5136,7 @@ HOST-SUFFIX,mingxuan.store,Direct
 HOST-SUFFIX,mingyuanfund.com,Direct
 HOST-SUFFIX,mingyuanyun.com,Direct
 HOST-SUFFIX,minhangshi.com,Direct
+HOST-SUFFIX,minimax.cn,Direct
 HOST-SUFFIX,minimaxi.com,Direct
 HOST-SUFFIX,minitiao.com,Direct
 HOST-SUFFIX,mioffice.cn,Direct
@@ -5161,6 +5182,7 @@ HOST-SUFFIX,modelarts-infer.com,Direct
 HOST-SUFFIX,modelarts-maas.cn,Direct
 HOST-SUFFIX,modelarts-maas.com,Direct
 HOST-SUFFIX,modelers.cn,Direct
+HOST-SUFFIX,modelscope.cn,Direct
 HOST-SUFFIX,modernjs.cn,Direct
 HOST-SUFFIX,modex.com.cn,Direct
 HOST-SUFFIX,moecat.best,Direct
@@ -5791,6 +5813,7 @@ HOST-SUFFIX,qiantucdn.com,Direct
 HOST-SUFFIX,qianuni.com,Direct
 HOST-SUFFIX,qianwen.com,Direct
 HOST-SUFFIX,qianwenai.com,Direct
+HOST-SUFFIX,qianwenaiapi.com,Direct
 HOST-SUFFIX,qianxin.com,Direct
 HOST-SUFFIX,qianxincdn.com,Direct
 HOST-SUFFIX,qianxuecloud.com,Direct
@@ -6232,6 +6255,7 @@ HOST-SUFFIX,shzq.com,Direct
 HOST-SUFFIX,si12333.cn,Direct
 HOST-SUFFIX,sichuanair.com,Direct
 HOST-SUFFIX,sifou.com,Direct
+HOST-SUFFIX,siliconflow.cn,Direct
 HOST-SUFFIX,simei8.com,Direct
 HOST-SUFFIX,simuwang.com,Direct
 HOST-SUFFIX,sina,Direct
@@ -6653,6 +6677,7 @@ HOST-SUFFIX,tencentcloud.com,Direct
 HOST-SUFFIX,tencentcloudapi.com,Direct
 HOST-SUFFIX,tencentcloudclub.com,Direct
 HOST-SUFFIX,tencentcloudcr.com,Direct
+HOST-SUFFIX,tencentcloudmaas.com,Direct
 HOST-SUFFIX,tencentcloudmarket.com,Direct
 HOST-SUFFIX,tencentcloudns.com,Direct
 HOST-SUFFIX,tencentcloudsec.com,Direct
@@ -6671,6 +6696,7 @@ HOST-SUFFIX,tencenteiam.com,Direct
 HOST-SUFFIX,tencentelasticsearch.com,Direct
 HOST-SUFFIX,tencentid.com,Direct
 HOST-SUFFIX,tencentidentity.com,Direct
+HOST-SUFFIX,tencentmaas.com,Direct
 HOST-SUFFIX,tencentmeeting.cn,Direct
 HOST-SUFFIX,tencentmeeting.com,Direct
 HOST-SUFFIX,tencentmiying.com,Direct
@@ -7908,6 +7934,7 @@ HOST-SUFFIX,yinhang123.net,Direct
 HOST-SUFFIX,yinxiang.com,Direct
 HOST-SUFFIX,yinyuetai.com,Direct
 HOST-SUFFIX,yinzhaowang.com,Direct
+HOST-SUFFIX,yiqiaigc.com,Direct
 HOST-SUFFIX,yiqianbao.com,Direct
 HOST-SUFFIX,yiqifa.com,Direct
 HOST-SUFFIX,yiqifa.org,Direct
@@ -8277,6 +8304,7 @@ HOST-SUFFIX,zjol.com.cn,Direct
 HOST-SUFFIX,zjshulong.com,Direct
 HOST-SUFFIX,zjstv.com,Direct
 HOST-SUFFIX,zjxhedu.com,Direct
+HOST-SUFFIX,zjxingyun.xin,Direct
 HOST-SUFFIX,zjytxd.cn,Direct
 HOST-SUFFIX,zjytxp.cn,Direct
 HOST-SUFFIX,zjzs.net,Direct
