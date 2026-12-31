@@ -1,15 +1,15 @@
 # NAME: Google
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-30 20:03:24
-# SOURCE: appshubcc/bett-rules@434380c
+# UPDATED: 2026-12-31 20:33:13
+# SOURCE: appshubcc/bett-rules@678cbe0
 # HOST: 261
 # HOST-KEYWORD: 5
-# HOST-SUFFIX: 909
+# HOST-SUFFIX: 911
 # IP-CIDR: 926
 # IP6-CIDR: 90
 # USER-AGENT: 3
-# TOTAL: 2194
+# TOTAL: 2196
 HOST,2mdn-cn.net,Google
 HOST,2mdn.net,Google
 HOST,admob-cn.com,Google
@@ -285,6 +285,7 @@ HOST-SUFFIX,admeld.com,Google
 HOST-SUFFIX,admob-cn.com,Google
 HOST-SUFFIX,admob.com,Google
 HOST-SUFFIX,ads.youtube.com,Google
+HOST-SUFFIX,adsbygoogle.com,Google
 HOST-SUFFIX,adsense.com,Google
 HOST-SUFFIX,adsensecustomsearchads.com,Google
 HOST-SUFFIX,adsenseformobileapps.com,Google
@@ -775,6 +776,7 @@ HOST-SUFFIX,googlefiber.com,Google
 HOST-SUFFIX,googlefiber.net,Google
 HOST-SUFFIX,googlefinland.com,Google
 HOST-SUFFIX,googleflights-cn.net,Google
+HOST-SUFFIX,googlegroups.com,Google
 HOST-SUFFIX,googlemail.com,Google
 HOST-SUFFIX,googlemaps.com,Google
 HOST-SUFFIX,googlemashups.com,Google

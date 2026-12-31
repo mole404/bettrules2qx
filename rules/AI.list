@@ -1,11 +1,11 @@
 # NAME: AI
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-30 20:03:24
-# SOURCE: appshubcc/bett-rules@434380c
+# UPDATED: 2026-12-31 20:33:13
+# SOURCE: appshubcc/bett-rules@678cbe0
 # HOST: 55
-# HOST-SUFFIX: 201
-# TOTAL: 256
+# HOST-SUFFIX: 202
+# TOTAL: 257
 HOST,aicode.clients.google.com,AI
 HOST,aicode.clients6.google.com,AI
 HOST,aicode.googleapis.com,AI
@@ -258,6 +258,7 @@ HOST-SUFFIX,v0.dev,AI
 HOST-SUFFIX,vibes.ai,AI
 HOST-SUFFIX,windsurf.build,AI
 HOST-SUFFIX,windsurf.com,AI
+HOST-SUFFIX,workbuddy.ai,AI
 HOST-SUFFIX,x.ai,AI
 HOST-SUFFIX,youmind.ai,AI
 HOST-SUFFIX,youmind.com,AI

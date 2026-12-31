@@ -1,13 +1,13 @@
 # NAME: Proxy
 # AUTHOR: mole404
 # REPO: https://github.com/mole404/bettrules2qx
-# UPDATED: 2026-12-30 20:03:24
-# SOURCE: appshubcc/bett-rules@434380c
+# UPDATED: 2026-12-31 20:33:13
+# SOURCE: appshubcc/bett-rules@678cbe0
 # HOST: 76
 # HOST-KEYWORD: 26
-# HOST-SUFFIX: 36073
+# HOST-SUFFIX: 36077
 # USER-AGENT: 8
-# TOTAL: 36183
+# TOTAL: 36187
 HOST,1password.drift.click,Proxy
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,Proxy
 HOST,adobeereg.com,Proxy
@@ -5618,6 +5618,7 @@ HOST-SUFFIX,adpornu.xyz,Proxy
 HOST-SUFFIX,ads-pixiv.net,Proxy
 HOST-SUFFIX,ads-twitter.com,Proxy
 HOST-SUFFIX,adsafeprotected.com,Proxy
+HOST-SUFFIX,adsbygoogle.com,Proxy
 HOST-SUFFIX,adsense.com,Proxy
 HOST-SUFFIX,adsensecustomsearchads.com,Proxy
 HOST-SUFFIX,adsenseformobileapps.com,Proxy
@@ -9061,6 +9062,7 @@ HOST-SUFFIX,blurams.com,Proxy
 HOST-SUFFIX,blylq.buzz,Proxy
 HOST-SUFFIX,blyy3.com,Proxy
 HOST-SUFFIX,blz-contentstack.com,Proxy
+HOST-SUFFIX,blzstatic.com,Proxy
 HOST-SUFFIX,bm,Proxy
 HOST-SUFFIX,bm44666.com,Proxy
 HOST-SUFFIX,bm990.com,Proxy
@@ -24454,6 +24456,7 @@ HOST-SUFFIX,nudelive.com,Proxy
 HOST-SUFFIX,nudematurewomenpics.com,Proxy
 HOST-SUFFIX,nudemilfporn.com,Proxy
 HOST-SUFFIX,nudemy.com,Proxy
+HOST-SUFFIX,nudeov.com,Proxy
 HOST-SUFFIX,nudes7.com,Proxy
 HOST-SUFFIX,nudespree.com,Proxy
 HOST-SUFFIX,nudeteen.org,Proxy
@@ -27811,6 +27814,7 @@ HOST-SUFFIX,screenwisetrends.com,Proxy
 HOST-SUFFIX,screenwisetrendspanel.com,Proxy
 HOST-SUFFIX,screw-my-wife.com,Proxy
 HOST-SUFFIX,scribd.com,Proxy
+HOST-SUFFIX,scriptcat.org,Proxy
 HOST-SUFFIX,scriptspot.com,Proxy
 HOST-SUFFIX,scriptwrapper.com,Proxy
 HOST-SUFFIX,scrolller.com,Proxy
